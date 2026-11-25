@@ -1,0 +1,23 @@
+{
+  "eyebrow": "Stay Connected",
+  "heading": "Get Involved With",
+  "backgroundImage": "https://picsum.photos/seed/nuk-involved/1920/540",
+  "buttons": [
+    {
+      "label": "Sponsor A Surgery",
+      "to": "/donate"
+    },
+    {
+      "label": "Help Fight Cancer",
+      "to": "/donate"
+    },
+    {
+      "label": "Donate",
+      "to": "/donate"
+    },
+    {
+      "label": "Sponsor A Surgery",
+      "to": "/donate"
+    }
+  ]
+}

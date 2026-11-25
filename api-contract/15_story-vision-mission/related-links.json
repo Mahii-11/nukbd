@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "label": "NUK Background",
+      "to": "/story/nuk-background",
+      "badgeIcon": "logo"
+    },
+    {
+      "label": "LEGAL STATUS",
+      "to": "/story/legal-status",
+      "badgeIcon": "doc"
+    },
+    {
+      "label": "Leadership Structure",
+      "to": "/story/leadership-structure",
+      "badgeIcon": "org"
+    }
+  ]
+}

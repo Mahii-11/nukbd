@@ -1,0 +1,31 @@
+{
+  "heading": "Contact Us",
+  "submitEndpoint": "POST /api/v1/contact-messages",
+  "fields": [
+    {
+      "name": "name",
+      "type": "text",
+      "placeholder": "Enter Name",
+      "required": true
+    },
+    {
+      "name": "email",
+      "type": "email",
+      "placeholder": "Enter Email",
+      "required": true
+    },
+    {
+      "name": "phone",
+      "type": "tel",
+      "placeholder": "Enter Phone",
+      "required": false
+    },
+    {
+      "name": "message",
+      "type": "textarea",
+      "placeholder": "Enter Message",
+      "required": true
+    }
+  ],
+  "submitLabel": "Submit"
+}

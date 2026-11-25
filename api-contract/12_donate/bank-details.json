@@ -1,0 +1,28 @@
+{
+  "rows": [
+    {
+      "label": "Account Name",
+      "value": "KISHOREGANJ EYE HOSPITAL"
+    },
+    {
+      "label": "Account Number",
+      "value": "20501200205345210"
+    },
+    {
+      "label": "Bank Name",
+      "value": "Islami Bank Bangladesh PLC"
+    },
+    {
+      "label": "Branch",
+      "value": "KISHORGONJ, KISHORGONJ."
+    },
+    {
+      "label": "Routing Number",
+      "value": "125480671"
+    },
+    {
+      "label": "Swift Code",
+      "value": "IBBLBDDH"
+    }
+  ]
+}

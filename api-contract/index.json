@@ -1,0 +1,835 @@
+{
+  "_readme": "Machine-readable map: page -> route -> endpoint -> component JSON files -> frontend source. See README.md.",
+  "layout": {
+    "folder": "00_shared-layout",
+    "endpoint": "GET /api/v1/layout",
+    "note": "Loaded once; used on every page (AppLayout.jsx).",
+    "components": {
+      "siteSettings": {
+        "file": "site-settings.json",
+        "frontend": "components/Logo.jsx, PageBanner.jsx",
+        "dataSource": "data/content.js → contact, getInvolved.image"
+      },
+      "topBar": {
+        "file": "top-bar.json",
+        "frontend": "components/TopBar.jsx",
+        "dataSource": "data/content.js → contact"
+      },
+      "header": {
+        "file": "header.json",
+        "frontend": "components/Header.jsx",
+        "dataSource": "data/content.js → navLinks, headerButtons, buttonLinks"
+      },
+      "footer": {
+        "file": "footer.json",
+        "frontend": "components/Footer.jsx",
+        "dataSource": "data/content.js → footer"
+      },
+      "getInvolvedCta": {
+        "file": "get-involved-cta.json",
+        "frontend": "components/GetInvolved.jsx",
+        "dataSource": "data/content.js → getInvolved"
+      }
+    }
+  },
+  "pages": [
+    {
+      "key": "home",
+      "route": "/",
+      "endpoint": "GET /api/v1/pages/home",
+      "folder": "01_home",
+      "frontend": "pages/Home.jsx",
+      "components": {
+        "hero": {
+          "file": "hero-slider.json",
+          "frontend": "components/Hero.jsx",
+          "dataSource": "data/content.js → slides"
+        },
+        "welcomeDirector": {
+          "file": "welcome-director.json",
+          "frontend": "components/Welcome.jsx (left card)",
+          "dataSource": "data/content.js → director"
+        },
+        "welcomeStory": {
+          "file": "welcome-story.json",
+          "frontend": "components/Welcome.jsx (right card)",
+          "dataSource": "data/content.js → story (+ hard-coded centre card text)"
+        },
+        "impact": {
+          "file": "impact-stats.json",
+          "frontend": "components/Impact.jsx",
+          "dataSource": "data/content.js → impact"
+        },
+        "programs": {
+          "file": "programs-section.json",
+          "frontend": "components/Programs.jsx",
+          "dataSource": "data/content.js → programs, previousPrograms"
+        },
+        "news": {
+          "file": "news-section.json",
+          "frontend": "components/News.jsx",
+          "dataSource": "data/content.js → news",
+          "note": "Same records as /all-articles (first 4). Backend sends FULL title/excerpt; frontend truncates."
+        }
+      }
+    },
+    {
+      "key": "our-story",
+      "route": "/parent/our-story",
+      "endpoint": "GET /api/v1/pages/our-story",
+      "folder": "02_our-story",
+      "frontend": "pages/OurStory.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx",
+          "dataSource": "hard-coded title"
+        },
+        "storyCards": {
+          "file": "story-cards.json",
+          "frontend": "components/StoryCard.jsx",
+          "dataSource": "data/content.js → ourStory",
+          "note": "minHeight / badgeTop dropped: pure layout, stay in frontend."
+        }
+      }
+    },
+    {
+      "key": "network",
+      "route": "/parent/network",
+      "endpoint": "GET /api/v1/pages/network",
+      "folder": "03_network",
+      "frontend": "pages/Network.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx",
+          "dataSource": "data/network.js → title"
+        },
+        "storyCards": {
+          "file": "story-cards.json",
+          "frontend": "components/StoryCard.jsx",
+          "dataSource": "data/network.js → cards"
+        }
+      }
+    },
+    {
+      "key": "nuk-programs",
+      "route": "/parent/nuk-programs",
+      "endpoint": "GET /api/v1/pages/nuk-programs?page=1",
+      "folder": "04_nuk-programs",
+      "frontend": "pages/NukPrograms.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx",
+          "dataSource": "data/nukPrograms.js → title"
+        },
+        "programList": {
+          "file": "program-list.json",
+          "frontend": "components/ProgramRows.jsx (ProgramItem, Row, Collage)",
+          "dataSource": "data/nukPrograms.js → items, previous"
+        },
+        "pagination": {
+          "file": "pagination.json",
+          "frontend": "components/ProgramRows.jsx (Pagination)",
+          "dataSource": "data/nukPrograms.js → pages"
+        }
+      }
+    },
+    {
+      "key": "previous-programs",
+      "route": "/child/previous-programs",
+      "endpoint": "GET /api/v1/pages/previous-programs?page=1",
+      "folder": "05_previous-programs",
+      "frontend": "pages/PreviousPrograms.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx",
+          "dataSource": "data/previousPrograms.js → title"
+        },
+        "programList": {
+          "file": "program-list.json",
+          "frontend": "components/ProgramRows.jsx (ProgramItem)",
+          "dataSource": "data/previousPrograms.js → items",
+          "note": "paragraphs may contain **bold** markers."
+        },
+        "pagination": {
+          "file": "pagination.json",
+          "frontend": "components/ProgramRows.jsx (Pagination)",
+          "dataSource": "data/previousPrograms.js → pages"
+        }
+      }
+    },
+    {
+      "key": "get-involved",
+      "route": "/parent/get-involved",
+      "endpoint": "GET /api/v1/pages/get-involved",
+      "folder": "06_get-involved",
+      "frontend": "pages/GetInvolvedPage.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx",
+          "dataSource": "data/getInvolvedPage.js → title"
+        },
+        "sections": {
+          "file": "sections.json",
+          "frontend": "pages/GetInvolvedPage.jsx + components/ImageCard.jsx",
+          "dataSource": "data/getInvolvedPage.js → sections"
+        },
+        "contactForm": {
+          "file": "contact-form.json",
+          "frontend": "pages/GetInvolvedPage.jsx (form)",
+          "dataSource": "data/getInvolvedPage.js → contact",
+          "note": "Field names here are the request body keys of POST /api/v1/contact-messages."
+        }
+      }
+    },
+    {
+      "key": "research-publications",
+      "route": "/parent/research-publications",
+      "endpoint": "GET /api/v1/pages/research-publications",
+      "folder": "07_research-publications",
+      "frontend": "pages/ResearchPublications.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx",
+          "dataSource": "data/researchPublications.js → title"
+        },
+        "cards": {
+          "file": "cards.json",
+          "frontend": "components/ImageCard.jsx",
+          "dataSource": "data/researchPublications.js → cards"
+        }
+      }
+    },
+    {
+      "key": "all-articles",
+      "route": "/all-articles",
+      "endpoint": "GET /api/v1/articles?page=1",
+      "folder": "08_all-articles",
+      "frontend": "pages/AllArticles.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx",
+          "dataSource": "data/allArticles.js → title"
+        },
+        "articleList": {
+          "file": "article-list.json",
+          "frontend": "pages/AllArticles.jsx",
+          "dataSource": "data/allArticles.js → items, tags",
+          "note": "excerpt may contain **bold** markers. Article detail page does not exist yet (links are '#')."
+        },
+        "pagination": {
+          "file": "pagination.json",
+          "frontend": "components/ProgramRows.jsx (Pagination)",
+          "dataSource": "data/allArticles.js → pages"
+        }
+      }
+    },
+    {
+      "key": "brochures",
+      "route": "/brochure",
+      "endpoint": "GET /api/v1/brochures?page=1",
+      "folder": "09_brochures",
+      "frontend": "pages/Brochures.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx",
+          "dataSource": "hard-coded title + data/brochures.js → breadcrumb"
+        },
+        "brochureList": {
+          "file": "brochure-list.json",
+          "frontend": "pages/Brochures.jsx",
+          "dataSource": "data/brochures.js → items",
+          "note": "fileUrl is NEW (PDF link) - cards are currently href='#'."
+        },
+        "pagination": {
+          "file": "pagination.json",
+          "frontend": "components/ProgramRows.jsx (Pagination)",
+          "dataSource": "data/brochures.js → pages"
+        }
+      }
+    },
+    {
+      "key": "photo-gallery",
+      "route": "/show-photo-gallery",
+      "endpoint": "GET /api/v1/photo-gallery",
+      "folder": "10_photo-gallery",
+      "frontend": "pages/PhotoGallery.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx",
+          "dataSource": "data/photoGallery.js → title"
+        },
+        "gallery": {
+          "file": "gallery.json",
+          "frontend": "pages/PhotoGallery.jsx",
+          "dataSource": "data/photoGallery.js → tabs",
+          "note": "'tabs' renamed to 'categories'."
+        }
+      }
+    },
+    {
+      "key": "video-gallery",
+      "route": "/show-video-gallery",
+      "endpoint": "GET /api/v1/video-gallery",
+      "folder": "11_video-gallery",
+      "frontend": "pages/VideoGallery.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx",
+          "dataSource": "hard-coded title + breadcrumb"
+        },
+        "videoList": {
+          "file": "video-list.json",
+          "frontend": "pages/VideoGallery.jsx",
+          "dataSource": "data/videoGallery.js → items",
+          "note": "videoUrl is NEW (real file / YouTube URL). 'empty' flag replaced by videoUrl:null; name→fileName; h→height."
+        }
+      }
+    },
+    {
+      "key": "donate",
+      "route": "/donate",
+      "endpoint": "GET /api/v1/pages/donate",
+      "folder": "12_donate",
+      "frontend": "pages/Donate.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx",
+          "dataSource": "hard-coded title + breadcrumb"
+        },
+        "intro": {
+          "file": "intro.json",
+          "frontend": "pages/Donate.jsx (headings)",
+          "dataSource": "hard-coded"
+        },
+        "bankDetails": {
+          "file": "bank-details.json",
+          "frontend": "pages/Donate.jsx (<dl>)",
+          "dataSource": "data/donate.js → bank",
+          "note": "[key,value] tuples turned into {label,value} objects."
+        },
+        "donationForm": {
+          "file": "donation-form.json",
+          "frontend": "pages/Donate.jsx (form)",
+          "dataSource": "data/donate.js → modes, amounts, fields, gateways, declaration",
+          "note": "Field names are the request body keys of POST /api/v1/donations: mode, amount, donorName, phone, email, gateway."
+        }
+      }
+    },
+    {
+      "key": "notice",
+      "route": "/notice",
+      "endpoint": "GET /api/v1/notices",
+      "folder": "13_notice",
+      "frontend": "pages/Notice.jsx",
+      "components": {
+        "noticeList": {
+          "file": "notice-list.json",
+          "frontend": "pages/Notice.jsx",
+          "dataSource": "data/notices.js → items",
+          "note": "dateText is free text (not always a date). Newest first. fileUrl is the download link."
+        }
+      }
+    },
+    {
+      "key": "story-nuk-background",
+      "route": "/story/nuk-background",
+      "endpoint": "GET /api/v1/pages/story-nuk-background",
+      "folder": "14_story-nuk-background",
+      "frontend": "pages/NukBackground.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx (via StoryDetail)",
+          "dataSource": "data/nukBackground.js → title"
+        },
+        "storyContent": {
+          "file": "story-content.json",
+          "frontend": "components/StoryDetail.jsx (article card)",
+          "dataSource": "data/nukBackground.js → blocks",
+          "note": "Block = {label} (bold heading line) or {lead?, text} (paragraph; '\\n' = line break; lead = bold start). 'mt' spacing dropped (frontend)."
+        },
+        "relatedLinks": {
+          "file": "related-links.json",
+          "frontend": "components/StoryDetail.jsx (badge row)",
+          "dataSource": "data/nukBackground.js → related"
+        }
+      }
+    },
+    {
+      "key": "story-vision-mission",
+      "route": "/story/vision-mission",
+      "endpoint": "GET /api/v1/pages/story-vision-mission",
+      "folder": "15_story-vision-mission",
+      "frontend": "pages/VisionMission.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx (via StoryDetail)",
+          "dataSource": "data/visionMission.js → title"
+        },
+        "storyContent": {
+          "file": "story-content.json",
+          "frontend": "components/StoryDetail.jsx (article card)",
+          "dataSource": "data/visionMission.js → blocks",
+          "note": "Block = {label} (bold heading line) or {lead?, text} (paragraph; '\\n' = line break; lead = bold start). 'mt' spacing dropped (frontend)."
+        },
+        "relatedLinks": {
+          "file": "related-links.json",
+          "frontend": "components/StoryDetail.jsx (badge row)",
+          "dataSource": "data/visionMission.js → related"
+        }
+      }
+    },
+    {
+      "key": "story-legal-status",
+      "route": "/story/legal-status",
+      "endpoint": "GET /api/v1/pages/story-legal-status",
+      "folder": "16_story-legal-status",
+      "frontend": "pages/LegalStatus.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx (via StoryDetail)",
+          "dataSource": "data/legalStatus.js → title"
+        },
+        "storyContent": {
+          "file": "story-content.json",
+          "frontend": "components/StoryDetail.jsx (article card)",
+          "dataSource": "data/legalStatus.js → blocks",
+          "note": "Block = {label} (bold heading line) or {lead?, text} (paragraph; '\\n' = line break; lead = bold start). 'mt' spacing dropped (frontend)."
+        },
+        "relatedLinks": {
+          "file": "related-links.json",
+          "frontend": "components/StoryDetail.jsx (badge row)",
+          "dataSource": "data/legalStatus.js → related"
+        }
+      }
+    },
+    {
+      "key": "story-leadership-structure",
+      "route": "/story/leadership-structure",
+      "endpoint": "GET /api/v1/pages/story-leadership-structure",
+      "folder": "17_story-leadership-structure",
+      "frontend": "pages/LeadershipStructure.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx (via StoryDetail)",
+          "dataSource": "data/leadershipStructure.js → title"
+        },
+        "storyContent": {
+          "file": "story-content.json",
+          "frontend": "components/StoryDetail.jsx (article card)",
+          "dataSource": "data/leadershipStructure.js → blocks",
+          "note": "Block = {label} (bold heading line) or {lead?, text} (paragraph; '\\n' = line break; lead = bold start). 'mt' spacing dropped (frontend)."
+        },
+        "relatedLinks": {
+          "file": "related-links.json",
+          "frontend": "components/StoryDetail.jsx (badge row)",
+          "dataSource": "data/leadershipStructure.js → related"
+        }
+      }
+    },
+    {
+      "key": "network-detail/bgwpa",
+      "route": "/network/bangladesh-garment-workers-protection-alliance-bgwpa",
+      "endpoint": "GET /api/v1/network/bgwpa",
+      "folder": "18_network-detail_bgwpa",
+      "frontend": "pages/Bgwpa.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx (via ProgramDetail)",
+          "dataSource": "data/bgwpa.js → title"
+        },
+        "detailHeader": {
+          "file": "detail-header.json",
+          "frontend": "pages/ProgramDetail.jsx (h2, sub, hero image)",
+          "dataSource": "data/bgwpa.js → title, sub, image, aspect"
+        },
+        "contentBlocks": {
+          "file": "content-blocks.json",
+          "frontend": "pages/ProgramDetail.jsx (Block switch)",
+          "dataSource": "data/bgwpa.js → blocks, big",
+          "note": "Rich content - block types are defined in _reference/rich-content-blocks.md. seed fields replaced by full image urls."
+        },
+        "pager": {
+          "file": "pager.json",
+          "frontend": "pages/ProgramDetail.jsx (PagerLink)",
+          "dataSource": "data/bgwpa.js → prev, next"
+        }
+      }
+    },
+    {
+      "key": "network-detail/scib",
+      "route": "/network/social-compliance-initiative-bangladesh-scib",
+      "endpoint": "GET /api/v1/network/scib",
+      "folder": "19_network-detail_scib",
+      "frontend": "pages/Scib.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx (via ProgramDetail)",
+          "dataSource": "data/scib.js → title"
+        },
+        "detailHeader": {
+          "file": "detail-header.json",
+          "frontend": "pages/ProgramDetail.jsx (h2, sub, hero image)",
+          "dataSource": "data/scib.js → title, sub, image, aspect"
+        },
+        "contentBlocks": {
+          "file": "content-blocks.json",
+          "frontend": "pages/ProgramDetail.jsx (Block switch)",
+          "dataSource": "data/scib.js → blocks, big",
+          "note": "Rich content - block types are defined in _reference/rich-content-blocks.md. seed fields replaced by full image urls."
+        },
+        "pager": {
+          "file": "pager.json",
+          "frontend": "pages/ProgramDetail.jsx (PagerLink)",
+          "dataSource": "data/scib.js → prev, next"
+        }
+      }
+    },
+    {
+      "key": "nuk-programs-detail/kishoreganj-eye-hospital-keh",
+      "route": "/nuk-programs/kishoreganj-eye-hospital-keh",
+      "endpoint": "GET /api/v1/programs/kishoreganj-eye-hospital-keh",
+      "folder": "20_program-detail_kishoreganj-eye-hospital-keh",
+      "frontend": "pages/KishoreganjEyeHospital.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx (via ProgramDetail)",
+          "dataSource": "data/kishoreganjEyeHospital.js → title"
+        },
+        "detailHeader": {
+          "file": "detail-header.json",
+          "frontend": "pages/ProgramDetail.jsx (h2, sub, hero image)",
+          "dataSource": "data/kishoreganjEyeHospital.js → title, sub, image, aspect"
+        },
+        "contentBlocks": {
+          "file": "content-blocks.json",
+          "frontend": "pages/ProgramDetail.jsx (Block switch)",
+          "dataSource": "data/kishoreganjEyeHospital.js → blocks, big",
+          "note": "Rich content - block types are defined in _reference/rich-content-blocks.md. seed fields replaced by full image urls."
+        },
+        "pager": {
+          "file": "pager.json",
+          "frontend": "pages/ProgramDetail.jsx (PagerLink)",
+          "dataSource": "data/kishoreganjEyeHospital.js → prev, next"
+        }
+      }
+    },
+    {
+      "key": "nuk-programs-detail/egarosindur-community-hospital",
+      "route": "/nuk-programs/egarosindur-community-hospital",
+      "endpoint": "GET /api/v1/programs/egarosindur-community-hospital",
+      "folder": "21_program-detail_egarosindur-community-hospital",
+      "frontend": "pages/EgarosindurHospital.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx (via ProgramDetail)",
+          "dataSource": "data/egarosindurHospital.js → title"
+        },
+        "detailHeader": {
+          "file": "detail-header.json",
+          "frontend": "pages/ProgramDetail.jsx (h2, sub, hero image)",
+          "dataSource": "data/egarosindurHospital.js → title, sub, image, aspect"
+        },
+        "contentBlocks": {
+          "file": "content-blocks.json",
+          "frontend": "pages/ProgramDetail.jsx (Block switch)",
+          "dataSource": "data/egarosindurHospital.js → blocks, big",
+          "note": "Rich content - block types are defined in _reference/rich-content-blocks.md. seed fields replaced by full image urls."
+        },
+        "pager": {
+          "file": "pager.json",
+          "frontend": "pages/ProgramDetail.jsx (PagerLink)",
+          "dataSource": "data/egarosindurHospital.js → prev, next"
+        }
+      }
+    },
+    {
+      "key": "nuk-programs-detail/nari-uddug-kendra-eye-hospital",
+      "route": "/nuk-programs/nari-uddug-kendra-eye-hospital",
+      "endpoint": "GET /api/v1/programs/nari-uddug-kendra-eye-hospital",
+      "folder": "22_program-detail_nari-uddug-kendra-eye-hospital",
+      "frontend": "pages/NukEyeHospital.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx (via ProgramDetail)",
+          "dataSource": "data/nukEyeHospital.js → title"
+        },
+        "detailHeader": {
+          "file": "detail-header.json",
+          "frontend": "pages/ProgramDetail.jsx (h2, sub, hero image)",
+          "dataSource": "data/nukEyeHospital.js → title, sub, image, aspect"
+        },
+        "contentBlocks": {
+          "file": "content-blocks.json",
+          "frontend": "pages/ProgramDetail.jsx (Block switch)",
+          "dataSource": "data/nukEyeHospital.js → blocks, big",
+          "note": "Rich content - block types are defined in _reference/rich-content-blocks.md. seed fields replaced by full image urls."
+        },
+        "pager": {
+          "file": "pager.json",
+          "frontend": "pages/ProgramDetail.jsx (PagerLink)",
+          "dataSource": "data/nukEyeHospital.js → prev, next"
+        }
+      }
+    },
+    {
+      "key": "nuk-programs-detail/womens-cancer-control-program",
+      "route": "/nuk-programs/womens-cancer-control-program",
+      "endpoint": "GET /api/v1/programs/womens-cancer-control-program",
+      "folder": "23_program-detail_womens-cancer-control-program",
+      "frontend": "pages/WomensCancerProgram.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx (via ProgramDetail)",
+          "dataSource": "data/womensCancerProgram.js → title"
+        },
+        "detailHeader": {
+          "file": "detail-header.json",
+          "frontend": "pages/ProgramDetail.jsx (h2, sub, hero image)",
+          "dataSource": "data/womensCancerProgram.js → title, sub, image, aspect"
+        },
+        "contentBlocks": {
+          "file": "content-blocks.json",
+          "frontend": "pages/ProgramDetail.jsx (Block switch)",
+          "dataSource": "data/womensCancerProgram.js → blocks, big",
+          "note": "Rich content - block types are defined in _reference/rich-content-blocks.md. seed fields replaced by full image urls."
+        },
+        "pager": {
+          "file": "pager.json",
+          "frontend": "pages/ProgramDetail.jsx (PagerLink)",
+          "dataSource": "data/womensCancerProgram.js → prev, next"
+        }
+      }
+    },
+    {
+      "key": "nuk-programs-detail/rural-womens-economic-empowerment-program",
+      "route": "/nuk-programs/rural-womens-economic-empowerment-program",
+      "endpoint": "GET /api/v1/programs/rural-womens-economic-empowerment-program",
+      "folder": "24_program-detail_rural-womens-economic-empowerment-program",
+      "frontend": "pages/Rweep.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx (via ProgramDetail)",
+          "dataSource": "data/rweep.js → title"
+        },
+        "detailHeader": {
+          "file": "detail-header.json",
+          "frontend": "pages/ProgramDetail.jsx (h2, sub, hero image)",
+          "dataSource": "data/rweep.js → title, sub, image, aspect"
+        },
+        "contentBlocks": {
+          "file": "content-blocks.json",
+          "frontend": "pages/ProgramDetail.jsx (Block switch)",
+          "dataSource": "data/rweep.js → blocks, big",
+          "note": "Rich content - block types are defined in _reference/rich-content-blocks.md. seed fields replaced by full image urls."
+        },
+        "pager": {
+          "file": "pager.json",
+          "frontend": "pages/ProgramDetail.jsx (PagerLink)",
+          "dataSource": "data/rweep.js → prev, next"
+        }
+      }
+    },
+    {
+      "key": "nuk-programs-detail/garment-factory-and-workers-support-program",
+      "route": "/nuk-programs/garment-factory-and-workers-support-program",
+      "endpoint": "GET /api/v1/programs/garment-factory-and-workers-support-program",
+      "folder": "25_program-detail_garment-factory-and-workers-support-program",
+      "frontend": "pages/GarmentFactory.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx (via ProgramDetail)",
+          "dataSource": "data/garmentFactory.js → title"
+        },
+        "detailHeader": {
+          "file": "detail-header.json",
+          "frontend": "pages/ProgramDetail.jsx (h2, sub, hero image)",
+          "dataSource": "data/garmentFactory.js → title, sub, image, aspect"
+        },
+        "contentBlocks": {
+          "file": "content-blocks.json",
+          "frontend": "pages/ProgramDetail.jsx (Block switch)",
+          "dataSource": "data/garmentFactory.js → blocks, big",
+          "note": "Rich content - block types are defined in _reference/rich-content-blocks.md. seed fields replaced by full image urls."
+        },
+        "pager": {
+          "file": "pager.json",
+          "frontend": "pages/ProgramDetail.jsx (PagerLink)",
+          "dataSource": "data/garmentFactory.js → prev, next"
+        }
+      }
+    },
+    {
+      "key": "nuk-programs-detail/social-justice-counselling-and-legal-aid-program",
+      "route": "/nuk-programs/social-justice-counselling-and-legal-aid-program",
+      "endpoint": "GET /api/v1/programs/social-justice-counselling-and-legal-aid-program",
+      "folder": "26_program-detail_social-justice-counselling-and-legal-aid-program",
+      "frontend": "pages/SocialJustice.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx (via ProgramDetail)",
+          "dataSource": "data/socialJustice.js → title"
+        },
+        "detailHeader": {
+          "file": "detail-header.json",
+          "frontend": "pages/ProgramDetail.jsx (h2, sub, hero image)",
+          "dataSource": "data/socialJustice.js → title, sub, image, aspect"
+        },
+        "contentBlocks": {
+          "file": "content-blocks.json",
+          "frontend": "pages/ProgramDetail.jsx (Block switch)",
+          "dataSource": "data/socialJustice.js → blocks, big",
+          "note": "Rich content - block types are defined in _reference/rich-content-blocks.md. seed fields replaced by full image urls."
+        },
+        "pager": {
+          "file": "pager.json",
+          "frontend": "pages/ProgramDetail.jsx (PagerLink)",
+          "dataSource": "data/socialJustice.js → prev, next"
+        }
+      }
+    },
+    {
+      "key": "nuk-programs-detail/adolescent-right-support-programme-arsp",
+      "route": "/nuk-programs/adolescent-right-support-programme-arsp",
+      "endpoint": "GET /api/v1/programs/adolescent-right-support-programme-arsp",
+      "folder": "27_program-detail_adolescent-right-support-programme-arsp",
+      "frontend": "pages/Arsp.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx (via ProgramDetail)",
+          "dataSource": "data/arsp.js → title"
+        },
+        "detailHeader": {
+          "file": "detail-header.json",
+          "frontend": "pages/ProgramDetail.jsx (h2, sub, hero image)",
+          "dataSource": "data/arsp.js → title, sub, image, aspect"
+        },
+        "contentBlocks": {
+          "file": "content-blocks.json",
+          "frontend": "pages/ProgramDetail.jsx (Block switch)",
+          "dataSource": "data/arsp.js → blocks, big",
+          "note": "Rich content - block types are defined in _reference/rich-content-blocks.md. seed fields replaced by full image urls."
+        },
+        "pager": {
+          "file": "pager.json",
+          "frontend": "pages/ProgramDetail.jsx (PagerLink)",
+          "dataSource": "data/arsp.js → prev, next"
+        }
+      }
+    },
+    {
+      "key": "nuk-programs-detail/sports-and-physical-activities-for-womens-empowerment",
+      "route": "/nuk-programs/sports-and-physical-activities-for-womens-empowerment",
+      "endpoint": "GET /api/v1/programs/sports-and-physical-activities-for-womens-empowerment",
+      "folder": "28_program-detail_sports-and-physical-activities-for-womens-empowerment",
+      "frontend": "pages/SportsActivities.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx (via ProgramDetail)",
+          "dataSource": "data/sportsActivities.js → title"
+        },
+        "detailHeader": {
+          "file": "detail-header.json",
+          "frontend": "pages/ProgramDetail.jsx (h2, sub, hero image)",
+          "dataSource": "data/sportsActivities.js → title, sub, image, aspect"
+        },
+        "contentBlocks": {
+          "file": "content-blocks.json",
+          "frontend": "pages/ProgramDetail.jsx (Block switch)",
+          "dataSource": "data/sportsActivities.js → blocks, big",
+          "note": "Rich content - block types are defined in _reference/rich-content-blocks.md. seed fields replaced by full image urls."
+        },
+        "pager": {
+          "file": "pager.json",
+          "frontend": "pages/ProgramDetail.jsx (PagerLink)",
+          "dataSource": "data/sportsActivities.js → prev, next"
+        }
+      }
+    },
+    {
+      "key": "nuk-programs-detail/self-defense-karate-training-for-girls-and-young-women",
+      "route": "/nuk-programs/self-defense-karate-training-for-girls-and-young-women",
+      "endpoint": "GET /api/v1/programs/self-defense-karate-training-for-girls-and-young-women",
+      "folder": "29_program-detail_self-defense-karate-training-for-girls-and-young-women",
+      "frontend": "pages/KarateTraining.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx (via ProgramDetail)",
+          "dataSource": "data/karateTraining.js → title"
+        },
+        "detailHeader": {
+          "file": "detail-header.json",
+          "frontend": "pages/ProgramDetail.jsx (h2, sub, hero image)",
+          "dataSource": "data/karateTraining.js → title, sub, image, aspect"
+        },
+        "contentBlocks": {
+          "file": "content-blocks.json",
+          "frontend": "pages/ProgramDetail.jsx (Block switch)",
+          "dataSource": "data/karateTraining.js → blocks, big",
+          "note": "Rich content - block types are defined in _reference/rich-content-blocks.md. seed fields replaced by full image urls."
+        },
+        "pager": {
+          "file": "pager.json",
+          "frontend": "pages/ProgramDetail.jsx (PagerLink)",
+          "dataSource": "data/karateTraining.js → prev, next"
+        }
+      }
+    },
+    {
+      "key": "nuk-programs-detail/bicycles-for-girls-empowerment",
+      "route": "/nuk-programs/bicycles-for-girls-empowerment",
+      "endpoint": "GET /api/v1/programs/bicycles-for-girls-empowerment",
+      "folder": "30_program-detail_bicycles-for-girls-empowerment",
+      "frontend": "pages/Bicycles.jsx",
+      "components": {
+        "pageBanner": {
+          "file": "page-banner.json",
+          "frontend": "components/PageBanner.jsx (via ProgramDetail)",
+          "dataSource": "data/bicycles.js → title"
+        },
+        "detailHeader": {
+          "file": "detail-header.json",
+          "frontend": "pages/ProgramDetail.jsx (h2, sub, hero image)",
+          "dataSource": "data/bicycles.js → title, sub, image, aspect"
+        },
+        "contentBlocks": {
+          "file": "content-blocks.json",
+          "frontend": "pages/ProgramDetail.jsx (Block switch)",
+          "dataSource": "data/bicycles.js → blocks, big",
+          "note": "Rich content - block types are defined in _reference/rich-content-blocks.md. seed fields replaced by full image urls."
+        },
+        "pager": {
+          "file": "pager.json",
+          "frontend": "pages/ProgramDetail.jsx (PagerLink)",
+          "dataSource": "data/bicycles.js → prev, next"
+        }
+      }
+    }
+  ]
+}

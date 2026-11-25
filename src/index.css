@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-plum: #990066;
+  --color-plum-dark: #7c1f5b;
+  --color-magenta: #c9188c;
+  --color-pink-bar: #dc4a94;
+  --color-ink: #1a2b4c;
+  --font-sans: Arial, Helvetica, "Liberation Sans", sans-serif;
+  --font-serif: "Cardo", Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* in-page anchors must clear the sticky header and the badges that poke above each card */
+[id] {
+  scroll-margin-top: 150px;
+}
+
+body {
+  overflow-x: clip;
+  font-family: var(--font-sans);
+  color: #444;
+  background: #fff;
+}

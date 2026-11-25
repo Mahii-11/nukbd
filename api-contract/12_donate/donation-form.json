@@ -1,0 +1,73 @@
+{
+  "submitEndpoint": "POST /api/v1/donations",
+  "modes": [
+    {
+      "value": "one_time",
+      "label": "One Time Donation"
+    },
+    {
+      "value": "monthly",
+      "label": "Monthly Donation"
+    }
+  ],
+  "presetAmounts": {
+    "currencySymbol": "$",
+    "values": [
+      250,
+      300,
+      350,
+      400
+    ]
+  },
+  "anyAmountLabel": "Any Donation Amount",
+  "fields": [
+    {
+      "name": "amount",
+      "label": "Donation Amount",
+      "type": "number",
+      "required": true
+    },
+    {
+      "name": "donorName",
+      "label": "Donor Name",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "phone",
+      "label": "Phone",
+      "type": "tel",
+      "required": true
+    },
+    {
+      "name": "email",
+      "label": "Email",
+      "type": "email",
+      "required": true
+    }
+  ],
+  "paymentGatewayLabel": "Payment Gateway",
+  "gateways": [
+    {
+      "id": "bkash",
+      "label": "Pay With Bkash"
+    },
+    {
+      "id": "nagad",
+      "label": "Pay With Nagad"
+    },
+    {
+      "id": "card",
+      "label": "Pay Using Card"
+    },
+    {
+      "id": "ssl",
+      "label": "SSLCOMMERZ"
+    }
+  ],
+  "submitLabel": "Donate",
+  "declaration": {
+    "title": "Declaration:",
+    "text": "text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in"
+  }
+}

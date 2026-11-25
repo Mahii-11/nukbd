@@ -1,0 +1,111 @@
+{
+  "columns": [
+    {
+      "type": "address",
+      "heading": "Address",
+      "lines": [
+        "2/21 Babor Road,",
+        "Block-B,",
+        "Mohammadpur,",
+        "Dhaka-1207."
+      ]
+    },
+    {
+      "type": "hospital",
+      "heading": "Kishoreganj Eye Hospital",
+      "address": "Latibabad, Kishoreganj.",
+      "mobile": "+880 1324-735141",
+      "email": "kishoreganj.eye.hospital@gmail.com"
+    },
+    {
+      "type": "hospital",
+      "heading": "Egarosindur Community Hospital",
+      "address": "Egarosindur, Mothkhola, Pakundia, Kishorganj.",
+      "mobile": "+880 1324-735122",
+      "email": "asachdmn@gmail.com"
+    },
+    {
+      "type": "hospital",
+      "heading": "Nari Uddug Kendra Eye Hospital",
+      "address": "SA Tower 2nd Floor, Kathaltola Mor, Vhadail Bazar, Ashulia, Savar.",
+      "mobile": "+880 1324-735120",
+      "email": "nukeh2021@gmail.com"
+    },
+    {
+      "type": "contact",
+      "heading": "Contact",
+      "mobile": "+880 1711-522843",
+      "emails": [
+        "nari@bangla.net.bd",
+        "info@nukbd.org"
+      ]
+    },
+    {
+      "type": "links",
+      "heading": "Fundraising",
+      "links": [
+        {
+          "label": "Sponsor A Surgery",
+          "to": "/donate"
+        },
+        {
+          "label": "Help Fight Cancer",
+          "to": "/donate"
+        },
+        {
+          "label": "Donate",
+          "to": "/donate"
+        },
+        {
+          "label": "Cancer Patients",
+          "to": "#"
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "heading": "Useful Links",
+      "links": [
+        {
+          "label": "Kishoreganj Eye Hospital (KEH)",
+          "to": "/nuk-programs/kishoreganj-eye-hospital-keh"
+        },
+        {
+          "label": "NUK Programs",
+          "to": "/parent/nuk-programs"
+        },
+        {
+          "label": "NUK Background",
+          "to": "/story/nuk-background"
+        },
+        {
+          "label": "LEGAL STATUS",
+          "to": "/story/legal-status"
+        }
+      ]
+    },
+    {
+      "type": "social",
+      "heading": "Social Links",
+      "links": [
+        {
+          "name": "YouTube",
+          "url": "#"
+        },
+        {
+          "name": "Facebook",
+          "url": "#"
+        },
+        {
+          "name": "Instagram",
+          "url": "#"
+        },
+        {
+          "name": "Twitter",
+          "url": "#"
+        }
+      ]
+    }
+  ],
+  "copyright": "©Copyright 2025 NUK. All rights reserved"
+}

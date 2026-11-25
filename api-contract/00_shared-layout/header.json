@@ -1,0 +1,146 @@
+{
+  "navigation": [
+    {
+      "label": "Our Story",
+      "to": "/parent/our-story",
+      "children": [
+        {
+          "label": "NUK Background",
+          "to": "/story/nuk-background"
+        },
+        {
+          "label": "Vision & Mission",
+          "to": "/story/vision-mission"
+        },
+        {
+          "label": "Legal Status",
+          "to": "/story/legal-status"
+        },
+        {
+          "label": "Leadership Structure",
+          "to": "/story/leadership-structure"
+        }
+      ]
+    },
+    {
+      "label": "NUK Programs",
+      "to": "/parent/nuk-programs",
+      "children": [
+        {
+          "label": "Kishoreganj Eye Hospital (KEH)",
+          "to": "/nuk-programs/kishoreganj-eye-hospital-keh"
+        },
+        {
+          "label": "Egarosindur Community Hospital",
+          "to": "/nuk-programs/egarosindur-community-hospital"
+        },
+        {
+          "label": "Nari Uddug Kendra Eye Hospital",
+          "to": "/nuk-programs/nari-uddug-kendra-eye-hospital"
+        },
+        {
+          "label": "Women's Cancer Control Program",
+          "to": "/nuk-programs/womens-cancer-control-program"
+        },
+        {
+          "label": "Rural Women's Economic Empowerment Program",
+          "to": "/nuk-programs/rural-womens-economic-empowerment-program"
+        },
+        {
+          "label": "Previous Programs",
+          "to": "/child/previous-programs",
+          "children": [
+            {
+              "label": "Garment Factory and Workers Support Program",
+              "to": "/nuk-programs/garment-factory-and-workers-support-program"
+            },
+            {
+              "label": "Social Justice Counselling and Legal Aid Program",
+              "to": "/nuk-programs/social-justice-counselling-and-legal-aid-program"
+            },
+            {
+              "label": "Adolescents Right Support Proramme (ARSP)",
+              "to": "/nuk-programs/adolescent-right-support-programme-arsp"
+            },
+            {
+              "label": "Sports and Physical Activities for Women's Empowerment",
+              "to": "/nuk-programs/sports-and-physical-activities-for-womens-empowerment"
+            },
+            {
+              "label": "Self Defense (Karate) Training for Girls and Young Women",
+              "to": "/nuk-programs/self-defense-karate-training-for-girls-and-young-women"
+            },
+            {
+              "label": "Bicycles for Girls' Empowerment",
+              "to": "/nuk-programs/bicycles-for-girls-empowerment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Network",
+      "to": "/parent/network",
+      "children": [
+        {
+          "label": "Bangladesh Garment Workers Protection Alliance (BGWPA)",
+          "to": "/network/bangladesh-garment-workers-protection-alliance-bgwpa"
+        },
+        {
+          "label": "Social Compliance Initiative Bangladesh (SCIB)",
+          "to": "/network/social-compliance-initiative-bangladesh-scib"
+        }
+      ]
+    },
+    {
+      "label": "Research & Publications",
+      "to": "/parent/research-publications",
+      "children": [
+        {
+          "label": "Global Annual Reports",
+          "to": "#"
+        },
+        {
+          "label": "News and Articles",
+          "to": "/all-articles"
+        },
+        {
+          "label": "Brochures",
+          "to": "/brochure"
+        },
+        {
+          "label": "Photo Gallery",
+          "to": "/show-photo-gallery"
+        },
+        {
+          "label": "Video Gallery",
+          "to": "/show-video-gallery"
+        }
+      ]
+    },
+    {
+      "label": "Get Involved",
+      "to": "/parent/get-involved"
+    },
+    {
+      "label": "Who We Are",
+      "to": "#",
+      "children": [
+        {
+          "label": "Notice",
+          "to": "/notice"
+        }
+      ]
+    }
+  ],
+  "actionButtons": [
+    {
+      "label": "Sponsor A Surgery",
+      "to": "/donate"
+    },
+    {
+      "label": "Help Fight Cancer",
+      "to": "/donate"
+    }
+  ]
+}

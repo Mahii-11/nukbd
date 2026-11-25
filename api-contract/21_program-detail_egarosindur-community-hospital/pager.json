@@ -1,0 +1,10 @@
+{
+  "previous": {
+    "label": "Kishoreganj Eye Hospital (KEH)",
+    "to": "/nuk-programs/kishoreganj-eye-hospital-keh"
+  },
+  "next": {
+    "label": "Nari Uddug Kendra Eye Hospital",
+    "to": "/nuk-programs/nari-uddug-kendra-eye-hospital"
+  }
+}

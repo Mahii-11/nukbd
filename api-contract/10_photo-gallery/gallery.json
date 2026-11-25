@@ -1,0 +1,97 @@
+{
+  "heading": "Photo Gallery",
+  "categories": [
+    {
+      "id": "nari-uddug-kendra",
+      "label": "Nari Uddug Kendra",
+      "photos": [
+        {
+          "id": "1-1",
+          "image": "https://picsum.photos/seed/pg-nuk-1/456/316"
+        },
+        {
+          "id": "1-2",
+          "image": "https://picsum.photos/seed/pg-nuk-2/456/316"
+        },
+        {
+          "id": "1-3",
+          "image": "https://picsum.photos/seed/pg-nuk-3/456/316"
+        },
+        {
+          "id": "1-4",
+          "image": "https://picsum.photos/seed/pg-nuk-4/456/316"
+        }
+      ]
+    },
+    {
+      "id": "kishoreganj-eye-hospital",
+      "label": "Kishoreganj Eye Hospital",
+      "photos": [
+        {
+          "id": "2-1",
+          "image": "https://picsum.photos/seed/pg-keh-1/456/316"
+        },
+        {
+          "id": "2-2",
+          "image": "https://picsum.photos/seed/pg-keh-2/456/316"
+        }
+      ]
+    },
+    {
+      "id": "egaroshindur-community-hospital",
+      "label": "Egaroshindur Community Hospital",
+      "photos": [
+        {
+          "id": "3-1",
+          "image": "https://picsum.photos/seed/pg-ech-1/456/316"
+        },
+        {
+          "id": "3-2",
+          "image": "https://picsum.photos/seed/pg-ech-2/456/316"
+        }
+      ]
+    },
+    {
+      "id": "nari-uddug-kendra-eye-hospital",
+      "label": "Nari Uddug Kendra Eye Hospital",
+      "photos": [
+        {
+          "id": "4-1",
+          "image": "https://picsum.photos/seed/pg-nukeh-1/456/316"
+        },
+        {
+          "id": "4-2",
+          "image": "https://picsum.photos/seed/pg-nukeh-2/456/316"
+        }
+      ]
+    },
+    {
+      "id": "women-s-cancer-control-program",
+      "label": "Women's Cancer Control Program",
+      "photos": [
+        {
+          "id": "5-1",
+          "image": "https://picsum.photos/seed/pg-wccp-1/456/316"
+        },
+        {
+          "id": "5-2",
+          "image": "https://picsum.photos/seed/pg-wccp-2/456/316"
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "label": "Other",
+      "photos": [
+        {
+          "id": "6-1",
+          "image": "https://picsum.photos/seed/pg-other-1/456/316"
+        },
+        {
+          "id": "6-2",
+          "image": "https://picsum.photos/seed/pg-other-2/456/316"
+        }
+      ]
+    }
+  ]
+}

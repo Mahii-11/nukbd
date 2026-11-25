@@ -1,0 +1,25 @@
+{
+  "title": "Our Impact 1991-2025",
+  "stats": [
+    {
+      "icon": "calendar",
+      "value": "34",
+      "label": "Years Of Foundation"
+    },
+    {
+      "icon": "board",
+      "value": "48",
+      "label": "Programs & Projects"
+    },
+    {
+      "icon": "pin",
+      "value": "64",
+      "label": "Area Coverage Districts"
+    },
+    {
+      "icon": "people",
+      "value": "17.5M",
+      "label": "Total Beneficiaries"
+    }
+  ]
+}

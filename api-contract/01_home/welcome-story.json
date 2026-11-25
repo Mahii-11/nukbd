@@ -1,0 +1,16 @@
+{
+  "title": "Our Story",
+  "text": "Nari Uddug Kendra (NUK), established in 1991, is a national non-government women's development support organization mandated to promote gender equality, human rights and foster personal and political empowerment of women and girls in Bangladesh. The organization aims to mobilize both women as beneficiaries and agents of change and the institutions addressing women-related issues in development. NUK is currently one of the few NGOs addressing gender in governance, economic globalization and international trade, and women's health nee...",
+  "photos": [
+    "https://picsum.photos/seed/nuk-story-1/300/260",
+    "https://picsum.photos/seed/nuk-story-2/300/200",
+    "https://picsum.photos/seed/nuk-story-3/300/200"
+  ],
+  "centerCard": {
+    "tagline": "CENTER FOR WOMENS INITIATIVES",
+    "name": "NARI UDDUG KENDRA",
+    "address": "2/1 Babor Road, Block-B, MOHAMMADPUR, DHAKA 1207."
+  },
+  "buttonLabel": "Read more",
+  "link": "/parent/our-story"
+}

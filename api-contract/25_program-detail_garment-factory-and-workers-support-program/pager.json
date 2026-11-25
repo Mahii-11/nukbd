@@ -1,0 +1,10 @@
+{
+  "previous": {
+    "label": "PREVIOUS PROGRAMS",
+    "to": "/child/previous-programs"
+  },
+  "next": {
+    "label": "Social Justice Counselling and Legal Aid Program",
+    "to": "/nuk-programs/social-justice-counselling-and-legal-aid-program"
+  }
+}

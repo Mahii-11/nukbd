@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "label": "VISION & MISSION",
+      "to": "/story/vision-mission",
+      "badgeIcon": "target"
+    },
+    {
+      "label": "LEGAL STATUS",
+      "to": "/story/legal-status",
+      "badgeIcon": "doc"
+    },
+    {
+      "label": "Leadership Structure",
+      "to": "/story/leadership-structure",
+      "badgeIcon": "org"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "autoplayMs": 5000,
+  "slides": [
+    {
+      "id": 1,
+      "image": "https://picsum.photos/seed/nuk-slide-1/1920/760",
+      "title": "Empowering Girls Through Awareness & Education",
+      "text": "School-based awareness sessions fostering knowledge, leadership, and confidence among adolescent girls.",
+      "buttonLabel": "Read more",
+      "link": "#"
+    },
+    {
+      "id": 2,
+      "image": "https://picsum.photos/seed/nuk-slide-2/1920/760",
+      "title": "Eye Care Close To Every Community",
+      "text": "Affordable, quality eye treatment reaching women, children and families in rural Bangladesh.",
+      "buttonLabel": "Read more",
+      "link": "#"
+    },
+    {
+      "id": 3,
+      "image": "https://picsum.photos/seed/nuk-slide-3/1920/760",
+      "title": "Fighting Cancer Through Early Detection",
+      "text": "Screening camps and awareness campaigns for breast and cervical cancer across the country.",
+      "buttonLabel": "Read more",
+      "link": "#"
+    }
+  ]
+}

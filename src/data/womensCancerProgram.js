@@ -1,0 +1,245 @@
+// Content for the Women's Cancer Control Program (WCCP) detail page. Block types: see ProgramDetail.jsx.
+// Original typos ("situtaion", "Deegree", "Kishorgonj", "Woth" ...) are kept. Photos are placeholders.
+
+const ph = (seed, w, h) => `https://picsum.photos/seed/${seed}/${w}/${h}`;
+
+const s = "serif";
+const sub = (text) => ({ t: "h", font: s, small: true, text });
+const para = (text) => ({ t: "p", font: s, pad: true, text });
+const pair = (a, b, h) => ({ t: "imgs", seeds: [a, b], widths: [1, 1], h, gapPx: 6 });
+
+export const womensCancerProgram = {
+  title: "Women's Cancer Control Program",
+  sub: "WCCP",
+  image: ph("wccp-hero", 1440, 940),
+  aspect: "445 / 233",
+  blocks: [
+    { t: "h", font: s, size: "lg", text: "Background" },
+    {
+      t: "p",
+      font: s,
+      text: "The Women's Cancer Control Program (WCCP) is a new healthcare initiative of NUK dedicated to preventing, detecting, and treating cancers that predominantly affect women. NUK primarily dedicated to its cancer control activities includes  prevention through raising awareness, providing mass screenings for early detection and ensuring accessible and equitable care, offering gender responsive support services, advancing research and advocacy to improve women's health outcomes in the context of Cancer. WCCP plays a vital role in reducing the burden of women-specific cancers and enhancing the overall well-being of women. NUK has vast experience for more than three decades of working with women’s rights and health. Based on huge experience and current establishments / infrastructures that already available, NUK has launched Women's Cancer Control Program at community, regional and national level.",
+    },
+    {
+      t: "p",
+      font: s,
+      text: "During the treatment crisis due in Corona outbreaks in Bangladesh 2019, Cancer patients become very vulnerable as they were refused to provide ongoing services, middle of Chemotherapy or radiation therapy from a humanitarian ground Nari Uddug Kendra (NUK) find referral services at the Ahsania Mission Cancer Hospital a NGO run hospital in Uttara, Dhaka. Since 2019 to 2022, NUK supported 13 Cancer patients from three neighboring villages of Egarosindhur Community Hospital namely 1) Egarosindur, 2) Chardeukandi and Zamalpur in Pakundia Upazila. Patients were supported for treatment suffering from various types of cancer. All of them were taking to Ahsania Mission Cancer Hospital, Dhaka for complete treatment cycles, counselling and follow-up support with the financial assistance provided by ED of NUK from her personal contribution.",
+    },
+    {
+      t: "p",
+      font: s,
+      text: "From this initiative, knowing the severity of cancer incidents and its long term follow –up and palliative care requirements NUK decided to undertake Community based Cancer Care and prevention, screening and early detection, and treatment services at the Community level through the Women’s Cancer Control Project officially launched 10 October 2023 in Kishorgonj District. Since then 20 patients got cancer treatment support from Nari Uddug Kendra and they came back to their regular lives. Being a women and female hormone and reproductive role of women makes women more vulnerable to cancer and health related problems /challenges.",
+    },
+    { t: "h", size: "lg", text: "Program Justification: impact, situtaion & Analysis" },
+    {
+      t: "p",
+      font: s,
+      text: "Currently population of Bangladesh are 17,29,54,319 are the ninth most populous country in the world. The population growth rates remains 1.01. There are 1.3 to 1.5 million cancer patients are in Bangladesh with about two hundred thousand patients newly diagnosed with cancer each year. According to the available information, lung cancer and oral cancer are the two top cancers in males. Breast cancer and Cervical Cancer are prevalent in women. According to the NIC one out of two male diagnosed cancer received treatment and one out of three women received treatment. There are around 150 qualified clinical oncologists and 16 pediatric oncologists are working in different hospitals mostly in Dhaka.",
+    },
+    {
+      t: "p",
+      font: s,
+      text: "Regular cancer treatment almost not available within the existing hospitals. Cancer patients from wealthy families travel India, Singapore and Thailand for treatment with high amount of money. But patients from rural poor or middle class families are totally vulnerable for seeking or obtaining cancer treatment from abroad. Almost all cancer patients have no idea where or whom to go for treatment after they somehow diagnosed with Cancer. Family members are become very worried as because they believe that, there is no cancer treatment is available and therefore mortality rates of cancer patients are very high in Bangladesh as almost 80% cancer patients are died. Most of the service available in 19 hospitals and 465 hospital beds are attached as indoor or day care facilities for chemotherapy in the oncology/radiotherapy departments.  There are about 15 linear accelerators, 12 Co-60 telegraphy and 12 brachytherapy units currently available. Approximately 56 cancer chemotherapeutic agents are obtainable in Bangladesh.",
+    },
+    { t: "p", font: s, text: "Very few Research facilities are available at the tertiary care centres and a few multi country collaborative research activities are going on." },
+    {
+      t: "p",
+      font: s,
+      text: "To address the growing burden of cancer control and achieve  targets for  premature mortality reduction from non-communicable diseases (NCD)WHO’s Global set up an Action Plan for the prevention and control  of NCDs 2013-2020,and to achieve target 3.4 of the 2030 Nation’s Sustainable Development Goals effective programmes in comprehensive  cancer control are needed.",
+    },
+    {
+      t: "p",
+      font: s,
+      text: "The mission of the WHOs work in cancer control is to promote national cancer control policies, plans and programmes that are harmonized with strategies for NCDs and other related health concerns. WHO also developed seven cancer control modules for a practical guide for cancer program managers on how to plan overall cancer control effectively. These were development of evidence based prevention, early diagnosis ,screening, treatment and palliative care including on monitoring and evaluation through cancer registries and research that to be tailored to the local diseases burden and available resources. In line with WHOs guideline, Bangladesh has developed its first National Cancer Control Strategy and Plan of Action 2009-2015. These documents are excellent in terms of its literature and national cancer Control programs, but in reality, the implementation of the National Cancer Control Strategy and proposed Plan of Action is very poor.",
+    },
+
+    { t: "gap" },
+    { t: "h", font: s, size: "lg", text: "Cancer in Women" },
+    {
+      t: "p",
+      font: s,
+      text: "The impact of cancer on women encompasses issues of women's rights and health, stigma, and access to healthcare services. Diagnosis and treatment of cancer is delayed in women as a social and economically dependent member of the family. Doctors knows for decades that, men have a one in two chance of being diagnosed, while in case of women one in every three to be diagnosed (NCI, 2022). Moreover, due to women’s subordinated status in the society and family and women in poorer section in particular in the society face additional barriers to accessing healthcare services or present their health complaints openly.",
+    },
+    {
+      t: "p",
+      font: s,
+      text: "Breast cancer is now the number one cancer in women Bangladesh, both in terms of cases and deaths, with an estimate of 13,028 new cases in Bangladesh every year according to GLOBOCAN 2020. Delayed Cancer of Cervix (uterus) ranks next approximately 12000 new cases detected every year and over 6000 deaths due to the severity of the diseases.  Other most common cancers include stomach, oral cavity, Gallbladder, Thyroid and Liver cancer. Bangladesh has high burden of Cervical cancer due to lack of awareness, lack of screening ,high prevalence of risk factors includes-early marriage, early sexual activity and child bearing ,sexually transmitted disease and low socio-economic status of women in the family and society. But under the initiatives of WHO and UNFPA Bangladesh Ministry of Health and Family Welfare, developed National Strategy for Cervical Cancer Prevention and control, spanning from 2017 to 2022, launched HPV vaccine to girls aged between 9-14 along with early screening and treatment programs in 2023. Besides, women between 30-60 years are considered for screening as the lesions can be easily diagnosed and treated using simple and effective outpatient procedures. Since they do not cause any clinical symptoms, they can easily identified by cervical screening. But due to social conservatism, religious fundamentalism, social stigma, restricted mobility of women outside home and shyness women’s participation in Cervical Cancer Screening is remain challenges to achieve its targets. A consorted efforts needs to be made to mobilize women and their family members for mass participation of both young and adult women in Cervical Cancer control.",
+    },
+
+    { t: "gap" },
+    { t: "h", font: s, size: "lg", text: "Challenges of Breast Cancer Control:" },
+    {
+      t: "p",
+      font: s,
+      text: "As like GOB initiatives of cervical cancer, there is no such initiatives are yet exist for preventing, screening and treatment for Breast Cancer in Women. Mass level of women has no idea at all about the incidents and severity of breast cancer.   Besides again due to social stigma and lack of women’ mobility outside home and without companionship to health centres. Though Breast Cancer also easily detectable, and through early self-examination, detection the incidents of Breast Cancer can be reduced.",
+    },
+    {
+      t: "p",
+      font: s,
+      text: "Therefore, improving access to healthcare services and addressing social and cultural barriers that impact women's health outcomes are essential to lowering the incidence and mortality of cancer in women, as well as improving their quality of life. Gender responsive and integrated approaches are needed to implement and expand effective cancer control programs for women, including HPV vaccination, routine screening to detect early, timely and full treatment and care.",
+    },
+    { t: "h", font: s, size: "lg", text: "Objectives" },
+    {
+      t: "ul",
+      font: s,
+      items: [
+        "Community Mobilization, awareness raising and capacity building at national, regional and local level on women’s cancer through educations institutes and workplaces.",
+        "Screening and early detection at 3 NUK healthcare centers",
+        "Primary cancer care at community oncology clinics.",
+        "Provide integrated NCD screening",
+        "Advocacy on national cancer strategy, plan and program,",
+        "Facilitating the government cancer screening program and follow up the referral cases.",
+        "Research and advocacy on gender dimensions in Cancer.",
+      ],
+    },
+
+    { t: "gap" },
+    { t: "h", font: s, size: "lg", text: "WCCP Core Activities:" },
+    {
+      t: "ol",
+      font: s,
+      items: [
+        {
+          b: "Awareness building",
+          sub: [
+            "Awareness program on cancer highlighting breast and cervical cancer at educational institutions.",
+            "Awareness program on cancer at workplaces including RMG factories.",
+            "Awareness rising at community and household level.",
+          ],
+        },
+        {
+          b: "Screening and Early detection",
+          text: "Clinical Breast examination (CBE) for breast, Visual Inspection by Acetic Acid (VIA) for cervical and visual examination for oral cancers will be used for primary screening. High precision screening and diagnostic tests will be incorporated in phases.",
+        },
+        {
+          b: "Primary Cancer Care",
+          text: "NUK’s three health centers will provide primary consultation at OPD, online specialist consultation, cancer screening and guideline for treatment, at the tertiary hospitals. Family counseling and referral follow up are also important components of the project.",
+        },
+        {
+          b: "Cancer Research",
+          text: "Our country is still lacking an integrated organized cancer screening program. We also need to establish a population-based cancer registry for reliable data on cancer incidence and mortality. NUK will develop a population-based cancer registry in Pakundia and Katiadi UPZ in Kishoreganj district.",
+        },
+        {
+          b: "Integrated NCD Screening",
+          text: "NUK will also implement a project on integrated NCD screening (screening for breast, cervical and oral cancer along with diabetes and hypertension).",
+        },
+        {
+          b: "Advocacy on national cancer strategy, plan and program",
+          text: "Our country is still lacking any functioning national cancer control strategy, plan of action and program. National Cancer Registry program and National Cancer Screening program are very urgently needed to be implemented. NUK-WCCP will work on advocacy and formulation on this policies and program for consideration of appropriate government interventions.",
+        },
+        {
+          b: "Facilitating the Government Cancer Screening Programs and Follow up the Referral Cases.",
+          text: "NUK-WCCP will facilitate the government cancer screening program by raising awareness, motivation and follow up of the referral cases within its area of work.",
+        },
+        {
+          b: "Research and Advocacy on gender dimensions in Cancer",
+          text: "Gender bias is present throughout the healthcare system, from the interactions between patients and doctors to the medical research and policies that govern it Gender blindness and gender stereotypes among the patients, doctors, health workers, health administrators and researchers all are hold biased views for one gender over another. Because most cultures place a higher value on men and masculinity, gender bias affects women and girls most severely due to patriarchal values and resident ship. Therefore, NUK-WCCP intended to define gender dimension/barriers that need to be overcome for ensuring women’s easy and equal access into early detection, diagnosis and treatment for women cancer patients and their families. The findings of the study will be incorporated in the national Cancer prevention policy, programs and service delivery.",
+        },
+      ],
+    },
+
+    { t: "c", size: "lg", text: "Previous activities of NUK in cancer program:" },
+    sub("a. Cancer Awareness on Cancer Day 2023 at Community Level"),
+    { t: "p", font: s, text: "On the occasion of Cancer Day 2023, an awareness session on Cancer was held by Nari Uddug Kendra with the community people from 03 villages of Egarosindur Union of Pakundia Upazila in Kishoreganj district. More than 80 participants were present in the awareness session." },
+    pair("wccp-a1", "wccp-a2", 175),
+    sub("b. Orientation program on Breast and Cervical Cancer awareness at Pakundia Govt. Deegree College."),
+    para("Nari Uddug Kendra organized the orientation program on Breast and Cervical Cancer Awareness on 24 May 2023 at Pakundia Govt Degree College.  In this program, a total number of 215 female students and femal teachers participated and cooperated with the lecturer. Dr, Habubullah Talukder Raskin was the principal resource person of the session."),
+    pair("wccp-b1", "wccp-b2", 175),
+    sub("c. Free eye VIA test camp for all women’s at Pakundia Govt. College"),
+    para("The orientation sessions on Breast and Cervical cancer followed by VIA test camp with the support of the Pakundia Health Complex Screening team with the support of Nari Uddug Kendra at Pakundia Govt College. In the day-long VIA test camp, we examined a total number of 143 women free of cost and out of 143 women's total of 03 patients were positive for cervical cancer disease."),
+    pair("wccp-c1", "wccp-c2", 175),
+    sub("d. Orientation program on Breast and Cervical Cancer awareness at Mothkhola Girls High School"),
+    para("Nari Uddug Kendra organized the orientation program on Breast and Cervical Cancer Awareness on 24 May 2023 at Mothkhola Girls High School. In this program, a total number of 95 female students including all the with teachers participated and cooperated with the lecturer."),
+    { t: "img", seed: "wccp-d", h: 205 },
+    sub("e. Orientation program on Breast and Cervical Cancer awareness at Bahadia High School, at Pakundia Upazilla, Kishorgonj"),
+    para("Nari Uddug Kendra organized the 4th orientation program on Breast and Cervical Cancer Awareness on 18 September 2023 at Bahadia High School at Pakundia Upazilla, Kishorgonj. In this program, a total number of 85 female students with teachers participated and cooperated with the lecturer."),
+    pair("wccp-e1", "wccp-e2", 175),
+    sub("f. Free eye VIA test camp for women of all ages at Egarosindur Community Hospital"),
+    para("On the day of 18 September 2023, Nari Uddug Kendra at Egarosindur Community Hospital has organized a free VIA test camp with the support of the Screening Team from Pakundia Health Complex. In the day-long VIA test camp, we examined a total number of 20 women free of cost."),
+    pair("wccp-f1", "wccp-f2", 175),
+    sub("g. Cancer patient’s consultation at Egarosindur Community Hospital"),
+    para("Nari Uddug Kendra already started the cancer patient’s consultation at Egarosindur Community Hospital through Prof. Dr. Habibullah Talukder, Former Prof., NICRH. On the day of 04 September 2023, Nari Uddug Kendra at Egarosindur Community Hospital organized a free patient consultation service. On this day, we consulted a total number of 18 patients free of cost which came from different villages of Pakundia Upazila."),
+    { t: "img", seed: "wccp-g", h: 233 },
+    sub("h. Inauguration of Women's Cancer Control Program at Dhaka"),
+    para("On October 7, 2023, a discussion meeting was held on the inauguration of the \"Women's Cancer Control Program\" of Nari Uddug Kendra (NUK). Under the president of Mashuda Khatun Shefali, executive director of the NUK, women's health expert Dr. Halida Hanum Akhtar and cancer epidemiologist and advisor of WCCP of NUK Md. Habibullah Talukdar lectured in the discussion. Woth eminent journalists and members of the Executive Committee of NUK also participated in the discussion."),
+    pair("wccp-h1", "wccp-h2", 175),
+    sub("i. Inauguration of ‘Pink road show’ on breast cancer awareness day 2023 at Mohakhali"),
+    para("On October 10, 2023, Bangladesh Breast Cancer Awareness Forum announced the inauguration of a four-day pink road show 2023 in Mohakhali, Dhaka on the occasion of Breast Cancer Awareness Day 2023. Nari Uddug Kendra (NUK) along with other organizations participated in this program as a proud member. The roadshow is conducted in the greater Mymensingh division."),
+    pair("wccp-i1", "wccp-i2", 175),
+    sub("j. Sharing meeting with stakeholders and the UH & FPO of Kishoreganj"),
+    para("On October 10, 2023, a sharing meeting was conducted with health-related stakeholders of Kishoreganj and all upazila UH&FPO to inform them about the program of \"Women's Cancer Control Program\" of Nari Uddug Kendra. The program was conducted under the management of Mashuda Khatun Shefali, founder and executive director of NUK and chaired by Dr. Md. Saiful Islam, Civil Surgeon of Kishoreganj. At the beginning, Mashuda Khatun Shefali presented the organization's establishment history, three decades of activities and various aspects and action plans for women's cancer control programs."),
+    { t: "gap", small: true },
+    sub("k. ‘Pink road show’ on breast cancer awareness day 2023 with BBCAF"),
+    para("Each year the Nari Uddug Kendra celebrates Breast Cancer Awareness Day with the Bangladesh Breast Cancer Awareness Forum. The program includes rallies, awareness raising leaflet distribution etc. Founder and Executive Director of NUK Mashuda Khatun Shefali has chaired the rally program. Most of the staff of Kishoreganj Eye Hospital participated in this awareness rally."),
+    sub("l. ‘Pink road show’ on breast cancer awareness day 2023 at Pakundia"),
+    para("Each year the Nari Uddug Kendra celebrates Breast Cancer Awareness Day with the Bangladesh Breast Cancer Awareness Forum. The program includes rallies, awareness raising leaflet distribution etc. Founder and Executive Director of NUK Mashuda Khatun Shefali chaired the rally program and UNO of Pakundia Upazila Roslyn Shahid Chowdhury inaugurated this rally. Most of the staff of Egarosindur Community Hospital and the students of Pakundia pilot govt girls high school participated in this awareness rally."),
+    sub("m. Orientation session on breast cancer awareness day 2023 at Uttara Officers Club"),
+    para("‘Uttara Officers Club’organized an awareness-raising orientation session on 28 October 2023 in collaboration with Nari Uddug Kendra (NUK). The program was organized under the initiative of Mr. Dilruba Shahnaz, the newly elected efficient general secretary. Here, Dr. Habibullah Talukder Raskin gives a topical presentation as the main discussant. In addition to the male and female members of different ages of the club, students from different schools in the area participated in this session."),
+    sub("n. Orientation session on cervical and breast cancer awareness at Orbis International, Bangladesh"),
+    para("NUK's Women's Cancer Control Program has been introduced at the NUK and the ORBIS International partner meeting held on November 14, 2023 at the ORBIS Office. Prior to start the designated meeting half an hour spend on Cancer awareness rising among the meeting participants and introduction of NUK's Women's Cancer Control Program with particular focus on the objectives, scope of work and its operational strategies. Participants appreciate about the new program initiative of NUK and having the opportunity to personal awareness on Cancer."),
+    sub("o. Free Breast cancer screening camp for women of all ages at Egarosindur Community Hospital"),
+    para("On 19 April 2024, a free Breast cancer screening camp was organized by Nari Uddug Kendra at Egarosindur Community Hospital with the collaboration of the Shanti Cancer Foundation. In the day-long Breast cancer screening camp, we examined a total number of 68 women free of cost."),
+    sub("p. Cancer patient’s referral follow up"),
+    para("Nari Uddug Kendra regularly collects the VIA positive patient data from the Pakundia Upazila health complex. During July 2023 – November 2023 a total of 45 patients were identified as VIA positive and referred to Mymensingh medical college hospital. Through Egarosindur Community Hospital, Nari Uddug Kendra regularly follows up on these patients that they are confirmatory negative or confirmatory positive and if confirmatory positive then he/she was taking their treatment or not properly and where they will get tertiary services for their proper treatment."),
+    sub("q. Collect Case Study for Research"),
+    para("Nari Uddug Kendra regularly collects the case study of Cancer patients. Initially, we collected 10 case studies of cancer-affected patients and it is ongoing."),
+    sub("r. Homeopathic Treatment for Cancer Patients"),
+    para("Nari Uddug Kendra primarily started the treatment of cancer patients as a new way through Homeopathic medicine. Initially, a patient of Thyroid cancer taking the treatment of homeopathy for 03 months. Mashuda Khatun Shefali, founder of Nari Uddug Kendra is initiating this on a pilot basis. We hope we will get a better result for this initiative. The patient of Pakundia upazila of Kishoreganj district named Md. Shamsul Haque is taking this homeopathic treatment."),
+
+    { t: "gap" },
+    { t: "c", size: "lg", text: "Case Study" },
+    { t: "h", font: s, small: true, black: true, text: "Case Study 01: Mostafa’s Journey: The Catalyst for NUK’s Women's Cancer Control Program" },
+    { t: "img", seed: "wccp-case1", h: 233 },
+    { t: "p", font: s, black: true, text: "Mostafa, a 53-year-old banana seller from Egarosindur, was the first individual whose battle with cancer led to the inception of Nari Uddug Kendra’s (NUK) Women's Cancer Control Program (WCCP), even before the pandemic. Mostafa, a long-time smoker and suffering from cancer, approached Mashuda Khatun Shefali in his hometown. He sought help, not for himself, but for his daughters, anticipating that his death was imminent. His situation moved Shefali, who could not accept the idea of him dying without receiving any support. She became a beacon of hope for Mostafa, providing him with unwavering support during his treatment and recovery journey." },
+    { t: "p", font: s, black: true, text: "Ms. Shefali personally facilitated Mostafa’s treatment by arranging chemotherapy, securing a safe place for him to stay near the hospital (covering an 8,000 BDT monthly rent, as a bed in the hospital cost 2,100 BDT per day), and covering all medical expenses through the support of the Executive Director’s (ED) funds." },
+    { t: "p", font: s, black: true, text: "Through chemotherapy and continued care, Mostafa underwent three chemotherapy cycles, followed by radiation therapy, eventually becoming cancer-free. His battle with cancer ended successfully, and as of today, he owns a shop in the village market. His daughter, Minu, now works at the reception of ECH, thanks to the support and empowerment she received through NUK's intervention." },
+    { t: "p", font: s, black: true, text: "Mostafa’s journey inspired Ms. Shefali to establish the Women’s Cancer Control Program, which has grown significantly over time. Today, the WCCP is a fully functional initiative, assisting both men and women, children, and families affected by cancer. This program is a direct result of Mostafa's courage and Mashuda Khatun Shefali's compassion, paving the way for NUK's commitment to cancer care and awareness." },
+    { t: "h", font: s, small: true, black: true, text: "Cancer-Free for 5 Years" },
+    {
+      t: "ul",
+      font: s,
+      black: true,
+      compact: true,
+      items: [
+        "Initial Cancer Diagnosis: 2019, diagnosed with throat cancer, with chemotherapy and radiation treatment at Ahsania Mission Cancer Hospital, Abdullahpur.",
+        "Treatment Details: 3 chemotherapy cycles, 35 radiation therapy sessions.",
+        "Current Status: 5 years cancer-free (2019-2024), with regular follow-up visits twice a year.",
+        "Spiritual Commitment: Mostafa prays five times a week, maintaining a positive and hopeful outlook on life.",
+      ],
+    },
+    { t: "p", font: s, black: true, text: "Mostafa’s story exemplifies the power of community support and the difference one individual’s story can make in the fight against cancer. His journey was the inspiration behind the founding of NUK's Women's Cancer Control Program, a vital initiative that continues to serve those in need today." },
+    { t: "h", font: s, small: true, black: true, text: "Case Study 02: Nazma Akter’s Battle with Breast Cancer" },
+    { t: "p", font: s, black: true, text: "Background: Nazma Akter, a 45-year-old housewife from Egarosindur, faced a life-altering challenge when she was diagnosed with breast cancer in November 2022. With no personal income and limited financial resources, she struggled to navigate the costly and demanding treatment process." },
+    { t: "p", font: s, black: true, text: "Diagnosis & Treatment Journey: Nazma first sought medical attention at a popular hospital in Gazipur, though she resided far from advanced healthcare facilities. Fortunately, NUK’s community hospital in Egarosindur actively spreads awareness through miking about eye care, general health, and cancer support. Through these efforts, she learned about NUK’s cancer assistance programs and reached out to NUK’s Executive Director." },
+    {
+      t: "media",
+      font: s,
+      black: true,
+      seed: "wccp-nazma",
+      w: 233,
+      h: 233,
+      paras: [
+        "Upon consultation with two doctors, she was prescribed an eight-month chemotherapy regimen, completing eight chemotherapy sessions in 2022. Following this, she had to undergo radiotherapy five days a week before ultimately requiring a mastectomy in 2022–2023.",
+        "**Challenges & Social Stigma**: Challenges & Social Stigma: As a housewife with no income, affording treatment was a significant challenge. Her husband, influenced by societal stigma, was not supportive of her treatment journey. She experienced significant financial strain and had to sell personal belongings to afford treatment. Despite her struggles, she remained committed to her recovery.",
+        "Her three sons, still students, were unable to provide financial support. Additionally, she could not afford essential medications, including a Tk 500 syrup that helped improve her appetite.",
+      ],
+    },
+    { t: "p", font: s, black: true, text: "**Relapse & Continued Support**: On October 15, 2024, Nazma faced another setback as doctors identified a tumor recurrence. Although her cervical tumor was benign, she required another surgery. NUK’s Executive Director visited her home to assess her condition firsthand." },
+    { t: "h", font: s, small: true, black: true, text: "NUK’s Intervention & Support: NUK provided continuous support through:" },
+    {
+      t: "ul",
+      font: s,
+      black: true,
+      compact: true,
+      items: [
+        "Medical counseling and guidance at the Egarosindur Community Hospital (ECH)",
+        "Emotional and psychological counseling",
+        "Assistance in accessing necessary treatments and follow-ups",
+        "Raising awareness about her condition and advocating against societal stigma",
+      ],
+    },
+    { t: "p", font: s, black: true, text: "Nazma’s story highlights the importance of community-driven healthcare initiatives in empowering underprivileged women battling cancer. NUK remains committed to supporting women like her through awareness, medical care, and emotional support." },
+  ],
+  prev: { label: "Nari Uddug Kendra Eye Hospital", to: "/nuk-programs/nari-uddug-kendra-eye-hospital" },
+  next: { label: "Rural Women's Economic Empowerment Program", to: "/nuk-programs/rural-womens-economic-empowerment-program" },
+};

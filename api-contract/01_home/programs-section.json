@@ -1,0 +1,49 @@
+{
+  "heading": "NUK Programs",
+  "subheading": "Inclusive Programs for Sustainable Development",
+  "items": [
+    {
+      "id": "kishoreganj-eye-hospital-keh",
+      "title": "Kishoreganj Eye Hospital (KEH)",
+      "image": "https://picsum.photos/seed/nuk-prog-1/600/420",
+      "to": "/nuk-programs/kishoreganj-eye-hospital-keh"
+    },
+    {
+      "id": "egarosindur-community-hospital",
+      "title": "Egarosindur Community Hospital",
+      "image": "https://picsum.photos/seed/nuk-prog-2/600/420",
+      "to": "/nuk-programs/egarosindur-community-hospital"
+    },
+    {
+      "id": "nari-uddug-kendra-eye-hospital",
+      "title": "Nari Uddug Kendra Eye Hospital",
+      "image": "https://picsum.photos/seed/nuk-prog-3/600/420",
+      "to": "/nuk-programs/nari-uddug-kendra-eye-hospital"
+    },
+    {
+      "id": "womens-cancer-control-program",
+      "title": "Women's Cancer Control Program",
+      "image": "https://picsum.photos/seed/nuk-prog-4/600/420",
+      "to": "/nuk-programs/womens-cancer-control-program"
+    },
+    {
+      "id": "rural-womens-economic-empowerment-program",
+      "title": "Rural Women's Economic Empowerment Program",
+      "image": "https://picsum.photos/seed/nuk-prog-5/600/420",
+      "to": "/nuk-programs/rural-womens-economic-empowerment-program"
+    }
+  ],
+  "previousPrograms": {
+    "title": "PREVIOUS PROGRAMS",
+    "thumbnails": [
+      "https://picsum.photos/seed/nuk-prev-1/200/140",
+      "https://picsum.photos/seed/nuk-prev-2/200/140",
+      "https://picsum.photos/seed/nuk-prev-3/200/140"
+    ],
+    "to": "/child/previous-programs"
+  },
+  "viewAll": {
+    "label": "View all",
+    "to": "/parent/nuk-programs"
+  }
+}

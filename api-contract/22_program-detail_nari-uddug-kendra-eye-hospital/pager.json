@@ -1,0 +1,10 @@
+{
+  "previous": {
+    "label": "Egarosindur Community Hospital",
+    "to": "/nuk-programs/egarosindur-community-hospital"
+  },
+  "next": {
+    "label": "Women's Cancer Control Program",
+    "to": "/nuk-programs/womens-cancer-control-program"
+  }
+}

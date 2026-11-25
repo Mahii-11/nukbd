@@ -1,0 +1,29 @@
+{
+  "cards": [
+    {
+      "label": "Global Annual Reports",
+      "image": "https://picsum.photos/seed/gi-sponsor/1056/376",
+      "to": "#"
+    },
+    {
+      "label": "News And Articles",
+      "image": "https://picsum.photos/seed/gi-cancer/1056/376",
+      "to": "/all-articles"
+    },
+    {
+      "label": "Brochures",
+      "image": "https://picsum.photos/seed/gi-donate/1056/376",
+      "to": "/brochure"
+    },
+    {
+      "label": "Photo Gallery",
+      "image": "https://picsum.photos/seed/rp-photo/1056/376",
+      "to": "/show-photo-gallery"
+    },
+    {
+      "label": "Video Gallery",
+      "image": "https://picsum.photos/seed/gi-sponsor/1056/376",
+      "to": "/show-video-gallery"
+    }
+  ]
+}

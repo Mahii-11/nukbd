@@ -1,0 +1,40 @@
+{
+  "cards": [
+    {
+      "id": "nuk-background",
+      "title": "NUK Background",
+      "subtitle": "Background",
+      "text": "Nari Uddug Kendra (NUK), established in 1991, is a national non-government women's development  support organization mandated to promote gender equality, human rights and foster personal and political empowerment of women and girls in Bangladesh. The organization aims to...",
+      "to": "/story/nuk-background",
+      "badgeSide": "left",
+      "badgeIcon": "logo"
+    },
+    {
+      "id": "vision-mission",
+      "title": "VISION & MISSION",
+      "subtitle": "Vision:",
+      "text": "To empower women and girls to make them aware about their individual rights, train them to act collectively and promote gender equality through education, networking and advocacy at the state, society and market.",
+      "to": "/story/vision-mission",
+      "badgeSide": "right",
+      "badgeIcon": "target"
+    },
+    {
+      "id": "legal-status",
+      "title": "LEGAL STATUS",
+      "boldLead": "NUK",
+      "text": " is registered as a National Women NGO under the Societies Act XXI-1860, S-3228 and NGO Affairs Bureau of the Government of Bangladesh under the Foreign Donation Regulation Ordinance/Rule 1978, DSS/FDO/R/589",
+      "to": "/story/legal-status",
+      "badgeSide": "left",
+      "badgeIcon": "doc"
+    },
+    {
+      "id": "leadership-structure",
+      "title": "Leadership Structure",
+      "subtitle": "Leadership Structure",
+      "to": "/story/leadership-structure",
+      "badgeSide": "right",
+      "badgeIcon": "org"
+    }
+  ],
+  "buttonLabel": "Read More"
+}

@@ -1,0 +1,39 @@
+{
+  "sections": [
+    {
+      "heading": "Donation",
+      "cards": [
+        {
+          "label": "Sponsor A Surgery",
+          "image": "https://picsum.photos/seed/gi-sponsor/1056/376",
+          "to": "/donate"
+        },
+        {
+          "label": "Help Fight Cancer",
+          "image": "https://picsum.photos/seed/gi-cancer/1056/376",
+          "to": "/donate"
+        },
+        {
+          "label": "Donate",
+          "image": "https://picsum.photos/seed/gi-donate/1056/376",
+          "to": "#"
+        }
+      ]
+    },
+    {
+      "heading": "Volunteers & Career",
+      "cards": [
+        {
+          "label": "Volunteers",
+          "image": "https://picsum.photos/seed/gi-sponsor/1056/376",
+          "to": "#"
+        },
+        {
+          "label": "Career",
+          "image": "https://picsum.photos/seed/gi-cancer/1056/376",
+          "to": "#"
+        }
+      ]
+    }
+  ]
+}

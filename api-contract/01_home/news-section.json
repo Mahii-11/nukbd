@@ -1,0 +1,42 @@
+{
+  "eyebrow": "Stay Connected",
+  "heading": "News & Articles",
+  "items": [
+    {
+      "id": 1,
+      "slug": "tribute-to-language-martyrs-on-international-mother-language-day-by-kishoreganj",
+      "title": "Tribute to Language Martyrs on International Mother Language Day by Kishoreganj Eye Hospital",
+      "excerpt": "On the occasion of Shaheed Day and International Mother Language Day, observed...",
+      "image": "https://picsum.photos/seed/art-language-day/694/710",
+      "date": "22 February 2026"
+    },
+    {
+      "id": 2,
+      "slug": "common-eye-diseases-in-bangladesh-causes-symptoms-prevention-and-treatment",
+      "title": "Common Eye Diseases in Bangladesh: Causes, Symptoms, Prevention, and Treatment",
+      "excerpt": "Eye health is a growing public health concern in Bangladesh. Due to factors such as poverty, lac...",
+      "image": "https://picsum.photos/seed/art-eye-diseases/694/710",
+      "date": "04 January 2026"
+    },
+    {
+      "id": 3,
+      "slug": "breast-and-cervical-cancer-orientation-session",
+      "title": "Breast and Cervical Cancer Orientation Session.",
+      "excerpt": "As part of NUK's Women's Cancer Control Program, two comprehensive awareness sessions were conducted to educate young women on cancer prevention, with a parti...",
+      "image": "https://picsum.photos/seed/art-cancer-session/694/710",
+      "date": "01 September 2025"
+    },
+    {
+      "id": 4,
+      "slug": "awareness-session-on-breast-and-cervical-cancer-prevention-and-challenges",
+      "title": "Awareness Session on Breast and Cervical Cancer: Prevention and Challenges",
+      "excerpt": "At the beginning of the session, Mashuda Khatun Shefali, Executive Director of Nari Uddug Kendra (NUK), warmly welcomed the participants and employees of Grihayan Tahobil Bangladesh Bank. She intro...",
+      "image": "https://picsum.photos/seed/art-awareness-bank/694/710",
+      "date": "02 August 2025"
+    }
+  ],
+  "viewAll": {
+    "label": "View all",
+    "to": "/all-articles"
+  }
+}
