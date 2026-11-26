@@ -142,6 +142,11 @@ export const getAnnualReports = () => getSortedList("/anual-report-data", "anual
 
 export const getBrochures = () => getSortedList("/brochure-data", "brochures");
 
+// category-র "id"-ই slug
+export const getGalleryCategories = () => fetchData("/gallery-categories", { key: "categories" });
+
+export const getGalleryPhotos = (slug) => fetchData(`/gallery-category?slug=${encodeURIComponent(slug)}`, { key: "items" });
+
 // slug দিয়ে detail endpoint না আসা পর্যন্ত cached list থেকে slug মিলিয়ে নেওয়া হচ্ছে
 // ফেরত দেয়: { item, prev, next } — prev/next = তালিকার আগের/পরের লেখা (না থাকলে null)
 export const getNewsDetails = async (slug) => {

@@ -3,7 +3,7 @@ import { Link } from "react-router";
 import { previousPrograms } from "../data/content";
 import { getNukPrograms } from "../services/api";
 import ProgramsSkeleton from "../loader/ProgramsSkeleton";
-import { handleImgError } from "../utils/imageFallback";
+import ShimmerImage from "./ShimmerImage";
 
 const readMore =
   "flex h-[26px] w-[116px] items-center justify-center rounded-full bg-plum text-[10.5px] font-bold uppercase text-white";
@@ -31,23 +31,6 @@ const saveCards = (list) => {
     // storage বন্ধ বা ভর্তি — ignore
   }
 };
-
-// ছবি নামা পর্যন্ত shimmer, তারপর fade-in
-function CardImage({ src, alt }) {
-  const [loaded, setLoaded] = useState(false);
-
-  return (
-    <div className={`h-[353px] w-full ${loaded ? "" : "shimmer"}`}>
-      <img
-        src={src}
-        onLoad={() => setLoaded(true)}
-        onError={handleImgError}
-        alt={alt}
-        className={`h-full w-full object-cover transition-opacity duration-500 ${loaded ? "opacity-100" : "opacity-0"}`}
-      />
-    </div>
-  );
-}
 
 export default function Programs() {
   const [programs, setPrograms] = useState(readCards);
@@ -81,7 +64,7 @@ export default function Programs() {
           ) : (
             programs.map((p) => (
               <article key={p.id} className={`${card} h-[518px]`}>
-                <CardImage key={p.thumb_image} src={p.thumb_image} alt={p.title} />
+                <ShimmerImage key={p.thumb_image} src={p.thumb_image} alt={p.title} className="h-[353px] w-full" />
                 <h3 className="px-4 pt-[30px] text-center text-[19px] font-bold leading-[27px] text-[#14213d]">{p.title}</h3>
                 <Link to={`/nuk-programs/${p.slug}`} className={`${readMore} absolute bottom-[29px] left-1/2 -translate-x-1/2`}>
                   Read more
