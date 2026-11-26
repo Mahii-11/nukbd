@@ -56,7 +56,7 @@ export const navLinks = [
     label: "Research & Publications",
     to: "/parent/research-publications",
     children: [
-      { label: "Global Annual Reports", to: "#" },
+      { label: "Global Annual Reports", to: "/global-annual-reports" },
       { label: "News and Articles", to: "/all-articles" },
       { label: "Brochures", to: "/brochure" },
       { label: "Photo Gallery", to: "/show-photo-gallery" },
@@ -123,46 +123,6 @@ export const buttonLinks = { "Sponsor A Surgery": "/donate", "Help Fight Cancer"
 
 export const headerButtons = ["Sponsor A Surgery", "Help Fight Cancer"];
 
-export const slides = [
-  {
-    image: ph("nuk-slide-1", 1920, 760),
-    title: "Empowering Girls Through Awareness & Education",
-    text: "School-based awareness sessions fostering knowledge, leadership, and confidence among adolescent girls.",
-  },
-  {
-    image: ph("nuk-slide-2", 1920, 760),
-    title: "Eye Care Close To Every Community",
-    text: "Affordable, quality eye treatment reaching women, children and families in rural Bangladesh.",
-  },
-  {
-    image: ph("nuk-slide-3", 1920, 760),
-    title: "Fighting Cancer Through Early Detection",
-    text: "Screening camps and awareness campaigns for breast and cervical cancer across the country.",
-  },
-];
-
-export const director = {
-  image: ph("nuk-director", 360, 430),
-  title: "Executive Director Message",
-  text: "NUK has mostly focused on restructuring and transitioning from its donor dependency to self-sufficiency and sustainability, reflecting the organization's bright future as a pathfinder in the field of women's...",
-};
-
-export const story = {
-  title: "Our Story",
-  photos: [ph("nuk-story-1", 300, 260), ph("nuk-story-2", 300, 200), ph("nuk-story-3", 300, 200)],
-  text: "Nari Uddug Kendra (NUK), established in 1991, is a national non-government women's development support organization mandated to promote gender equality, human rights and foster personal and political empowerment of women and girls in Bangladesh. The organization aims to mobilize both women as beneficiaries and agents of change and the institutions addressing women-related issues in development. NUK is currently one of the few NGOs addressing gender in governance, economic globalization and international trade, and women's health nee...",
-};
-
-export const impact = {
-  title: "Our Impact 1991-2025",
-  stats: [
-    { icon: "calendar", value: "34", label: "Years Of Foundation" },
-    { icon: "board", value: "48", label: "Programs & Projects" },
-    { icon: "pin", value: "64", label: "Area Coverage Districts" },
-    { icon: "people", value: "17.5M", label: "Total Beneficiaries" },
-  ],
-};
-
 export const programs = [
   { title: "Kishoreganj Eye Hospital (KEH)", image: ph("nuk-prog-1", 600, 420) },
   { title: "Egarosindur Community Hospital", image: ph("nuk-prog-2", 600, 420) },
@@ -175,30 +135,6 @@ export const previousPrograms = {
   title: "PREVIOUS PROGRAMS",
   thumbs: [ph("nuk-prev-1", 200, 140), ph("nuk-prev-2", 200, 140), ph("nuk-prev-3", 200, 140)],
 };
-
-export const news = [
-  {
-    title: "Tribute to Language Ma...",
-    image: ph("nuk-news-1", 480, 270),
-    text: "On the occasion of Shaheed Day and International Mother Language Day, observed o...",
-  },
-  {
-    title: "Common Eye Diseases in...",
-    image: ph("nuk-news-2", 480, 270),
-    text: "Eye health is a growing public health concern in Bangladesh. Due to factors such...",
-  },
-  {
-    title: "Breast and Cervical Ca...",
-    image: ph("nuk-news-3", 480, 270),
-    // the live site prints these entities literally
-    text: "As part of NUK&rsquo;s Women&rsquo;s Cancer Control Program, two comprehensive a...",
-  },
-  {
-    title: "Awareness Sessions on B...",
-    image: ph("nuk-news-4", 480, 270),
-    text: "At the beginning of the session, Mashuda Khatun Shefali, Executive Director of N...",
-  },
-];
 
 export const getInvolved = {
   image: ph("nuk-involved", 1920, 540),

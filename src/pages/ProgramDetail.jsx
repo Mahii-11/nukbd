@@ -1,5 +1,6 @@
 import { Link } from "react-router";
 import PageBanner from "../components/PageBanner";
+import { handleImgError } from "../utils/imageFallback";
 
 const inkColor = "text-[#a63d8f]";
 const bnFont = "[font-family:'Noto_Sans_Bengali',sans-serif]";
@@ -369,11 +370,16 @@ export default function ProgramDetail({ data }) {
       <article className="mx-auto w-full max-w-[720px] px-4 pb-[100px] pt-[54px] xl:px-0">
         <h2 className="text-[26px] font-normal leading-[32px] text-black">{data.title}</h2>
         {data.sub && <p className="text-[20px] leading-[26px] text-[#a63d8f]">{data.sub}</p>}
-        <img src={data.image} alt={data.title} className="mt-[10px] h-auto w-full object-cover" style={{ aspectRatio: data.aspect ?? "720 / 377" }} />
+        {data.image && (
+          <img src={data.image} onError={handleImgError} alt={data.title} className="mt-[10px] h-auto w-full object-cover" style={{ aspectRatio: data.aspect ?? "720 / 377" }} />
+        )}
 
-        {data.blocks.map((b, i) => (
-          <Block key={i} b={b} big={data.big} />
-        ))}
+        {/* data.html = API থেকে আসা (sanitize করা) rich text; না থাকলে static blocks */}
+        {data.html !== undefined ? (
+          <div className="rich-content" dangerouslySetInnerHTML={{ __html: data.html }} />
+        ) : (
+          data.blocks.map((b, i) => <Block key={i} b={b} big={data.big} />)
+        )}
 
         <div className="mt-[34px] flex items-center justify-between">
           {data.prev ? <PagerLink dir="prev" {...data.prev} /> : <span />}

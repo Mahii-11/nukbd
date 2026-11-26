@@ -1,4 +1,9 @@
-import { impact } from "../data/content";
+import { useEffect, useState } from "react";
+import { getImpactStats } from "../services/api";
+import ImpactSkeleton from "../loader/ImpactSkeleton";
+
+// API শুধু stats দেয়, তাই heading এখানে থাকছে
+const TITLE = "Our Impact 1991-2025";
 
 // Soft rounded tile with a plum line-icon inside.
 function StatIcon({ name }) {
@@ -41,21 +46,43 @@ function StatIcon({ name }) {
 }
 
 export default function Impact() {
+  const [stats, setStats] = useState([]);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    const loadStats = async () => {
+      try {
+        setLoading(true);
+        setStats(await getImpactStats());
+      } catch (error) {
+        console.error("Error loading Impact stats", error);
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    loadStats();
+  }, []);
+
   return (
     <section className="bg-gradient-to-r from-[#7a1f5c] to-[#b32b63] pb-[100px] pt-[118px] text-white lg:h-[408px]">
       <div className="mx-auto w-full max-w-[1200px] px-4 xl:px-0">
-        <h2 className="text-center text-[27px] font-normal leading-[36px]">{impact.title}</h2>
-        <div className="mt-[48px] grid grid-cols-2 gap-y-8 lg:grid-cols-4 lg:gap-0">
-          {impact.stats.map((s) => (
-            <div key={s.label} className="flex items-center gap-[24px]">
-              <StatIcon name={s.icon} />
-              <div>
-                <div className="text-[48px] font-normal leading-[52px] text-[#ff9800] lg:text-[58px]">{s.value}</div>
-                <div className="mt-[2px] text-[11px] leading-[16px]">{s.label}</div>
+        <h2 className="text-center text-[27px] font-normal leading-[36px]">{TITLE}</h2>
+        {loading ? (
+          <ImpactSkeleton />
+        ) : (
+          <div className="mt-[48px] grid grid-cols-2 gap-y-8 lg:grid-cols-4 lg:gap-0">
+            {stats.map((s) => (
+              <div key={s.label} className="flex items-center gap-[24px]">
+                <StatIcon name={s.icon} />
+                <div>
+                  <div className="text-[48px] font-normal leading-[52px] text-[#ff9800] lg:text-[58px]">{s.value}</div>
+                  <div className="mt-[2px] text-[11px] leading-[16px]">{s.label}</div>
+                </div>
               </div>
-            </div>
-          ))}
-        </div>
+            ))}
+          </div>
+        )}
       </div>
     </section>
   );

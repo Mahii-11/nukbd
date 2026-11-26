@@ -53,8 +53,15 @@ export function ProgramItem({ image, title, label, paras, to, serif, small }) {
   );
 }
 
-export function Pagination({ pages }) {
-  const [page, setPage] = useState(1);
+// page / onChange দিলে controlled (যেমন API ডেটার pagination), না দিলে নিজের state-এ চলে
+export function Pagination({ pages, page: controlledPage, onChange }) {
+  const [innerPage, setInnerPage] = useState(1);
+  const page = controlledPage ?? innerPage;
+  const setPage = (v) => {
+    const next = typeof v === "function" ? v(page) : v;
+    setInnerPage(next);
+    onChange?.(next);
+  };
   const circle = "flex h-[32px] w-[32px] items-center justify-center rounded-full text-[13px] leading-none";
   return (
     <nav className="flex items-center justify-center gap-[8px] text-magenta" aria-label="Pagination">

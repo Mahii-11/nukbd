@@ -2,11 +2,14 @@ import { createBrowserRouter } from "react-router";
 import { RouterProvider } from "react-router/dom";
 import AppLayout from "./layout/AppLayout";
 import Home from "./pages/Home";
+import ExecutiveDirectorMessage from "./pages/ExecutiveDirectorMessage";
+import NewsDetail from "./pages/NewsDetail";
 import OurStory from "./pages/OurStory";
 import Network from "./pages/Network";
 import GetInvolvedPage from "./pages/GetInvolvedPage";
 import ResearchPublications from "./pages/ResearchPublications";
 import AllArticles from "./pages/AllArticles";
+import AnnualReports from "./pages/AnnualReports";
 import Brochures from "./pages/Brochures";
 import PhotoGallery from "./pages/PhotoGallery";
 import VideoGallery from "./pages/VideoGallery";
@@ -15,18 +18,8 @@ import Notice from "./pages/Notice";
 import Bgwpa from "./pages/Bgwpa";
 import Scib from "./pages/Scib";
 import NukPrograms from "./pages/NukPrograms";
-import EgarosindurHospital from "./pages/EgarosindurHospital";
-import KishoreganjEyeHospital from "./pages/KishoreganjEyeHospital";
-import NukEyeHospital from "./pages/NukEyeHospital";
-import WomensCancerProgram from "./pages/WomensCancerProgram";
-import Rweep from "./pages/Rweep";
+import NukProgramDetail from "./pages/NukProgramDetail";
 import PreviousPrograms from "./pages/PreviousPrograms";
-import GarmentFactory from "./pages/GarmentFactory";
-import SocialJustice from "./pages/SocialJustice";
-import Arsp from "./pages/Arsp";
-import SportsActivities from "./pages/SportsActivities";
-import KarateTraining from "./pages/KarateTraining";
-import Bicycles from "./pages/Bicycles";
 import NukBackground from "./pages/NukBackground";
 import VisionMission from "./pages/VisionMission";
 import LegalStatus from "./pages/LegalStatus";
@@ -37,11 +30,14 @@ const router = createBrowserRouter([
     element: <AppLayout />,
     children: [
       { index: true, element: <Home /> },
+      { path: "executive-director-message", element: <ExecutiveDirectorMessage /> },
+      { path: "news/:slug", element: <NewsDetail /> },
       { path: "parent/our-story", element: <OurStory /> },
       { path: "parent/nuk-programs", element: <NukPrograms /> },
       { path: "parent/network", element: <Network /> },
       { path: "parent/get-involved", element: <GetInvolvedPage /> },
       { path: "parent/research-publications", element: <ResearchPublications /> },
+      { path: "global-annual-reports", element: <AnnualReports /> },
       { path: "all-articles", element: <AllArticles /> },
       { path: "brochure", element: <Brochures /> },
       { path: "show-photo-gallery", element: <PhotoGallery /> },
@@ -50,18 +46,8 @@ const router = createBrowserRouter([
       { path: "notice", element: <Notice /> },
       { path: "network/bangladesh-garment-workers-protection-alliance-bgwpa", element: <Bgwpa /> },
       { path: "network/social-compliance-initiative-bangladesh-scib", element: <Scib /> },
-      { path: "nuk-programs/egarosindur-community-hospital", element: <EgarosindurHospital /> },
-      { path: "nuk-programs/kishoreganj-eye-hospital-keh", element: <KishoreganjEyeHospital /> },
-      { path: "nuk-programs/nari-uddug-kendra-eye-hospital", element: <NukEyeHospital /> },
-      { path: "nuk-programs/womens-cancer-control-program", element: <WomensCancerProgram /> },
-      { path: "nuk-programs/rural-womens-economic-empowerment-program", element: <Rweep /> },
+      { path: "nuk-programs/:slug", element: <NukProgramDetail /> },
       { path: "child/previous-programs", element: <PreviousPrograms /> },
-      { path: "nuk-programs/garment-factory-and-workers-support-program", element: <GarmentFactory /> },
-      { path: "nuk-programs/social-justice-counselling-and-legal-aid-program", element: <SocialJustice /> },
-      { path: "nuk-programs/adolescent-right-support-programme-arsp", element: <Arsp /> },
-      { path: "nuk-programs/sports-and-physical-activities-for-womens-empowerment", element: <SportsActivities /> },
-      { path: "nuk-programs/self-defense-karate-training-for-girls-and-young-women", element: <KarateTraining /> },
-      { path: "nuk-programs/bicycles-for-girls-empowerment", element: <Bicycles /> },
       { path: "story/nuk-background", element: <NukBackground /> },
       { path: "story/vision-mission", element: <VisionMission /> },
       { path: "story/legal-status", element: <LegalStatus /> },
