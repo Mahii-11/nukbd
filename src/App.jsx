@@ -15,8 +15,7 @@ import PhotoGallery from "./pages/PhotoGallery";
 import VideoGallery from "./pages/VideoGallery";
 import Donate from "./pages/Donate";
 import Notice from "./pages/Notice";
-import Bgwpa from "./pages/Bgwpa";
-import Scib from "./pages/Scib";
+import NetworkDetail from "./pages/NetworkDetail";
 import NukPrograms from "./pages/NukPrograms";
 import NukProgramDetail from "./pages/NukProgramDetail";
 import PreviousPrograms from "./pages/PreviousPrograms";
@@ -44,8 +43,7 @@ const router = createBrowserRouter([
       { path: "show-video-gallery", element: <VideoGallery /> },
       { path: "donate", element: <Donate /> },
       { path: "notice", element: <Notice /> },
-      { path: "network/bangladesh-garment-workers-protection-alliance-bgwpa", element: <Bgwpa /> },
-      { path: "network/social-compliance-initiative-bangladesh-scib", element: <Scib /> },
+      { path: "network/:slug", element: <NetworkDetail /> },
       { path: "nuk-programs/:slug", element: <NukProgramDetail /> },
       { path: "child/previous-programs", element: <PreviousPrograms /> },
       { path: "story/nuk-background", element: <NukBackground /> },

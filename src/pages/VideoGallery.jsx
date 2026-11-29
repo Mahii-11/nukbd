@@ -1,63 +1,86 @@
+import { useEffect, useState } from "react";
 import PageBanner from "../components/PageBanner";
-import { videoGallery as d } from "../data/videoGallery";
+import VideoGallerySkeleton from "../loader/VideoGallerySkeleton";
+import { getVideos } from "../services/api";
 
-const play = (cls) => (
-  <span className={`absolute left-1/2 top-1/2 flex h-[68px] w-[68px] -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full ${cls}`}>
-    <svg viewBox="0 0 24 24" className="ml-[3px] h-[28px] w-[28px] fill-white">
-      <path d="M8 5v14l11-7z" />
-    </svg>
-  </span>
-);
+const TITLE = "Video Gallery";
+const frame = "aspect-video w-full overflow-hidden rounded-[8px] bg-black";
 
-function Player({ v }) {
-  if (v.empty) return <div style={{ height: v.h }} />;
+// watch?v=, youtu.be/, shorts/, embed/, live/ — যেকোনো YouTube link থেকে video id; অন্য link হলে null
+const youtubeId = (url) =>
+  url?.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:[^#]*&)?v=|shorts\/|embed\/|live\/))([\w-]{11})/)?.[1] ?? null;
 
-  if (v.kind === "file") {
+function Player({ video }) {
+  const id = youtubeId(video.video_link);
+
+  if (!id) {
     return (
-      <div className="relative h-[470px] bg-black">
-        <p className="absolute left-[16px] top-[16px] z-10 text-[15px] font-bold text-white">{v.name}</p>
-        <img src={v.poster} alt="" className="absolute inset-x-0 top-[69px] h-[334px] w-full object-cover" />
-        {play("bg-[#444]/90")}
-        <span className="absolute bottom-[16px] right-[16px] z-10 flex h-[29px] items-center gap-[7px] rounded-[4px] bg-[#555] px-[12px] text-[13px] text-white">
-          <svg viewBox="0 0 16 16" className="h-[13px] w-[13px] fill-none stroke-white" strokeWidth="1.5">
-            <path d="M6 3H3v10h10v-3M9 2h5v5M14 2L7 9" />
-          </svg>
-          Open in browser
-        </span>
-      </div>
+      <a href={video.video_link} target="_blank" rel="noopener noreferrer" className={`${frame} flex items-center justify-center text-[14px] text-white underline`}>
+        Open video
+      </a>
     );
   }
 
   return (
-    <div className="relative overflow-hidden rounded-[8px] bg-black" style={{ height: v.h }}>
-      <img src={v.poster} alt="" className={`h-full w-full object-cover ${v.dark ? "opacity-70" : "grayscale"}`} />
-      {v.title && (
-        <p className="absolute inset-x-0 top-0 flex h-[70px] items-start gap-[12px] bg-gradient-to-b from-black/80 to-transparent px-[16px] pt-[10px] text-[17px] font-bold text-white">
-          <span className="mt-[2px] h-[38px] w-[38px] shrink-0 rounded-full border-2 border-white/80" />
-          {v.title}
-        </p>
-      )}
-      {!v.dark && play("bg-[#e62117]")}
+    <div className={frame}>
+      <iframe
+        src={`https://www.youtube-nocookie.com/embed/${id}`}
+        title={video.title}
+        loading="lazy"
+        referrerPolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowFullScreen
+        className="h-full w-full border-0"
+      />
     </div>
   );
 }
 
 export default function VideoGallery() {
+  const [videos, setVideos] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [failed, setFailed] = useState(false);
+
+  useEffect(() => {
+    const loadVideos = async () => {
+      try {
+        setVideos(await getVideos());
+      } catch (error) {
+        console.error("Error loading Videos", error);
+        setFailed(true);
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    loadVideos();
+  }, []);
+
   return (
     <>
-      <PageBanner title="Research & Publications" crumb="Video Gallery" />
+      <PageBanner title="Research & Publications" crumb={TITLE} />
 
       <div className="mx-auto w-full max-w-[1200px] px-4 pb-[76px] pt-[41px] xl:px-0">
-        <h2 className="text-[26px] font-bold leading-[34px] text-[#990066]">{d.title}</h2>
+        <h2 className="text-[26px] font-bold leading-[34px] text-[#990066]">{TITLE}</h2>
 
-        <div className="mt-[28px] grid gap-x-[22px] gap-y-[26px] md:grid-cols-2">
-          {d.items.map((v) => (
-            <figure key={v.caption} className="min-w-0">
-              <Player v={v} />
-              <figcaption className="mx-auto mt-[22px] max-w-[500px] text-center text-[13px] leading-[24px] text-[#666]">{v.caption}</figcaption>
-            </figure>
-          ))}
-        </div>
+        {!loading && videos.length === 0 ? (
+          <p className="mt-[28px] text-[14px] text-[#666]">
+            {failed ? "Could not load the videos. Please try again later." : "No videos available yet."}
+          </p>
+        ) : (
+          <div className="mt-[28px] grid gap-x-[22px] gap-y-[26px] md:grid-cols-2">
+            {loading ? (
+              <VideoGallerySkeleton />
+            ) : (
+              videos.map((v) => (
+                <figure key={v.id} className="min-w-0">
+                  <Player video={v} />
+                  <figcaption className="mx-auto mt-[22px] max-w-[500px] text-center text-[13px] leading-[24px] text-[#666]">{v.title}</figcaption>
+                </figure>
+              ))
+            )}
+          </div>
+        )}
       </div>
     </>
   );

@@ -1,4 +1,6 @@
-import { notices as d } from "../data/notices";
+import { useEffect, useState } from "react";
+import NoticeSkeleton from "../loader/NoticeSkeleton";
+import { getNotices } from "../services/api";
 
 // Plum "download document" icon
 function FileIcon() {
@@ -12,25 +14,55 @@ function FileIcon() {
   );
 }
 
+const row = "mb-[10px] flex min-h-[70px] flex-col gap-[8px] border border-[#e6a9cf] px-[20px] py-[16px] lg:grid lg:grid-cols-[440px_520px_1fr] lg:items-center lg:gap-0";
+
 export default function Notice() {
+  const [notices, setNotices] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [failed, setFailed] = useState(false);
+
+  useEffect(() => {
+    const loadNotices = async () => {
+      try {
+        setNotices(await getNotices());
+      } catch (error) {
+        console.error("Error loading Notices", error);
+        setFailed(true);
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    loadNotices();
+  }, []);
+
   return (
     <div className="mx-auto w-full max-w-[1200px] px-4 pb-[78px] pt-[44px] xl:px-0">
-      <h1 className="text-center text-[24px] font-bold leading-[34px] text-[#444]">{d.title}</h1>
+      <h1 className="text-center text-[24px] font-bold leading-[34px] text-[#444]">NOTICE</h1>
 
-      <ul className="mt-[30px]">
-        {d.items.map((n, i) => (
-          <li
-            key={i}
-            className="mb-[10px] flex min-h-[70px] flex-col gap-[8px] border border-[#e6a9cf] px-[20px] py-[16px] lg:grid lg:grid-cols-[440px_520px_1fr] lg:items-center lg:gap-0"
-          >
-            <span className="text-[14px] leading-[24px] text-[#8a8a8a] lg:pr-[40px]">{n.title}</span>
-            <span className="text-[14px] leading-[24px] text-[#8a8a8a] lg:pr-[40px]">{n.date}</span>
-            <a href={n.file} aria-label={`Download ${n.title}`} className="block w-fit">
-              <FileIcon />
-            </a>
-          </li>
-        ))}
-      </ul>
+      {!loading && notices.length === 0 ? (
+        <p className="mt-[30px] text-center text-[14px] text-[#666]">
+          {failed ? "Could not load the notices. Please try again later." : "No notices available yet."}
+        </p>
+      ) : (
+        <ul className="mt-[30px]">
+          {loading ? (
+            <NoticeSkeleton className={row} />
+          ) : (
+            notices.map((n) => (
+              <li key={n.id} className={row}>
+                <span className="text-[14px] leading-[24px] text-[#8a8a8a] lg:pr-[40px]">{n.title}</span>
+                <span className="text-[14px] leading-[24px] text-[#8a8a8a] lg:pr-[40px]">{n.deadline}</span>
+                {n.pdf && (
+                  <a href={n.pdf} target="_blank" rel="noopener noreferrer" aria-label={`Download ${n.title}`} className="block w-fit">
+                    <FileIcon />
+                  </a>
+                )}
+              </li>
+            ))
+          )}
+        </ul>
+      )}
     </div>
   );
 }

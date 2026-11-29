@@ -57,22 +57,16 @@ export const ChevronUp = (p) => (
   </svg>
 );
 
-const socials = [
-  { name: "YouTube", Icon: Youtube },
-  { name: "Facebook", Icon: Facebook },
-  { name: "Instagram", Icon: Instagram },
-  { name: "Twitter", Icon: Twitter },
-];
+export const Mail = (p) => (
+  <svg {...base} fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" {...p}>
+    <rect x="3" y="5" width="18" height="14" rx="2" />
+    <path d="M3.5 7l8.5 6.5L20.5 7" />
+  </svg>
+);
 
-// Row of social links. `box` styles each square, `icon` styles the glyph.
-export function SocialLinks({ className = "", box, icon }) {
-  return (
-    <div className={`flex ${className}`}>
-      {socials.map(({ name, Icon }) => (
-        <a key={name} href="#" aria-label={name} className={`flex items-center justify-center ${box}`}>
-          <Icon className={icon} />
-        </a>
-      ))}
-    </div>
-  );
-}
+export const LinkIcon = (p) => (
+  <svg {...base} fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" {...p}>
+    <path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1" />
+    <path d="M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 18.7l1-1" />
+  </svg>
+);

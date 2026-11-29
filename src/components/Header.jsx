@@ -12,7 +12,7 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 bg-white">
       <div className="mx-auto flex h-[100px] w-full max-w-[1200px] items-center px-4 xl:px-0">
-        <Logo width={218} className="max-w-[170px] sm:max-w-none" />
+        <Logo field="header_logo" width={218} className="max-w-[170px] sm:max-w-none" />
 
         <nav className="ml-[60px] hidden items-center gap-[18px] lg:flex">
           {navLinks.map(({ label, to, children }) => (

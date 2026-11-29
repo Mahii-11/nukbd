@@ -131,6 +131,21 @@ export const getNukProgram = (slug) => fetchData(`/nuk-program-data/${encodeURIC
 
 export const getNews = () => fetchData("/news-data");
 
+// Footer-এর ঠিকানা column; "name" field-এ আসলে ঠিকানা থাকে
+export const getHospitals = () => fetchData("/hospital-data", { key: "hospitals" });
+
+// site setting: logo, contact, ঠিকানা
+export const getSettings = () => fetchData("/setting-data", { key: "setting" }, true);
+
+// TopBar ও Footer-এর social link; status 1 = active
+export const getSocialLinks = async () => {
+  const list = await fetchData("/social-list");
+  return list.filter((s) => s.status === 1 && s.link);
+};
+
+// tender / ToR notice; backend নতুনটা আগে পাঠায়
+export const getNotices = () => fetchData("/notice-data", { key: "notices" });
+
 // serial অনুযায়ী সাজানো PDF তালিকা (annual report, brochure)
 const getSortedList = async (endpoint, key) => {
   const list = await fetchData(endpoint, { key });
@@ -141,6 +156,8 @@ const getSortedList = async (endpoint, key) => {
 export const getAnnualReports = () => getSortedList("/anual-report-data", "anual_reports");
 
 export const getBrochures = () => getSortedList("/brochure-data", "brochures");
+
+export const getVideos = () => getSortedList("/video-gallery-data", "videos");
 
 // category-র "id"-ই slug
 export const getGalleryCategories = () => fetchData("/gallery-categories", { key: "categories" });
@@ -154,6 +171,18 @@ export const getNewsDetails = async (slug) => {
   const index = list.findIndex((item) => item.slug === slug);
   if (index === -1) return { item: null, prev: null, next: null };
   return { item: list[index], prev: list[index - 1] || null, next: list[index + 1] || null };
+};
+
+// API-তে slug নেই, তাই title থেকে বানানো হয় (header menu-র link-এর সাথে মেলে)
+const slugify = (title) =>
+  (title || "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+
+export const getNetworks = async () => {
+  const list = await fetchData("/network-data", { key: "networks" });
+  return list.map((n) => ({ ...n, slug: slugify(n.title) }));
 };
 
 // 🔹 Form Submission Helper (FormData)

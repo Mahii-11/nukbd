@@ -3,11 +3,6 @@
 
 const ph = (seed, w, h) => `https://picsum.photos/seed/${seed}/${w}/${h}`;
 
-export const contact = {
-  phone: "+880 1711-522843",
-  address: "2/21 Babor Road, Block-B, Mohammadpur, Dhaka-1207.",
-};
-
 const storyPath = "/parent/our-story";
 
 export const navLinks = [
@@ -141,26 +136,18 @@ export const getInvolved = {
   buttons: ["Sponsor A Surgery", "Help Fight Cancer", "Donate", "Sponsor A Surgery"],
 };
 
+// footer-এর প্রথম দিকের column গুলোর ঠিকানা/ফোন/ইমেইল /hospital-data থেকে আসে।
+// API-তে heading নেই, তাই API-র id অনুযায়ী heading এখানে রাখা: id: [heading, underline width px]
+export const hospitalHeadings = {
+  2: ["Address", 141],
+  3: ["Kishoreganj Eye Hospital", 256],
+  4: ["Egarosindur Community Hospital", 256],
+  5: ["Nari Uddug Kendra Eye Hospital", 256],
+};
+
 export const footer = {
   columns: [
     // [heading, underline width px, lines]
-    ["Address", 141, ["2/21 Babor Road,", "Block-B,", "Mohammadpur,", "Dhaka-1207."]],
-    [
-      "Kishoreganj Eye Hospital",
-      256,
-      "Address: Latibabad, Kishoreganj. Mobile: +880 1324-735141 Email: kishoreganj.eye.hospital@gmail.com",
-    ],
-    [
-      "Egarosindur Community Hospital",
-      256,
-      "Address: Egarosindur, Mothkhola, Pakundia, Kishorganj. Mobile: +880 1324-735122 Email: asachdmn@gmail.com",
-    ],
-    [
-      "Nari Uddug Kendra Eye Hospital",
-      256,
-      "Address: SA Tower 2nd Floor, Kathaltola Mor, Vhadail Bazar, Ashulia, Savar. Mobile: +880 1324-735120 Email: nukeh2021@gmail.com",
-    ],
-    ["Contact", 141, ["Mobile: +880 1711-522843", "Email: nari@bangla.net.bd", "info@nukbd.org"]],
     ["Fundraising", 176, ["Sponsor A Surgery", "Help Fight Cancer", "Donate", "Cancer Patients"]],
     ["Useful Links", 176, ["Kishoreganj Eye Hospital (KEH)", "NUK Programs", "NUK Background", "LEGAL STATUS"]],
     ["Social Links", 176, null],
